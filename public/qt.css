@@ -1,0 +1,41 @@
+/* ===== big centered countdown (qtimer.js) ===== */
+.bcd{position:relative;flex:none;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 38%,#0f3f7a,#04122c 78%);
+ box-shadow:0 8px 20px #0009,0 0 0 4px #9fe6ffcc,0 0 30px #5ec8ff88,inset 0 0 24px #0008}
+.bcd svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.bcd circle{fill:none;stroke-width:9}
+.bcd .trk{stroke:#ffffff22}
+.bcd .prg{stroke:#8fe3ff;stroke-linecap:round;filter:drop-shadow(0 0 6px #6fd6ff)}
+.bcd b{position:relative;font-family:var(--font);font-weight:700;font-size:88px;line-height:1;color:#fff;text-shadow:0 0 18px #9fe6ff,0 3px 0 #05203f;margin-top:-8px}
+.bcd small{position:absolute;bottom:20px;font-size:15px;font-weight:800;letter-spacing:3px;color:#bfe8ff}
+.bcd.pop b{animation:bcdpop .35s ease-out}
+@keyframes bcdpop{0%{transform:scale(1.35)}100%{transform:scale(1)}}
+.bcd.low{box-shadow:0 8px 20px #0009,0 0 0 4px #ff8a8a,0 0 34px #ff3b3bcc,inset 0 0 24px #0008}
+.bcd.low .prg{stroke:#ff4d4d;filter:drop-shadow(0 0 8px #ff4d4d)}
+.bcd.low b{color:#ffd6d6;text-shadow:0 0 18px #ff4d4d,0 3px 0 #4a0008}
+.bcd.low{animation:bcdpulse .5s ease-in-out infinite alternate}
+@keyframes bcdpulse{to{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.bcd.low,.bcd.pop b{animation:none}}
+/* TV: centered across the question card, overlapping its top edge into the 16px gap / the card's own top padding.
+   The question text is kept clear by side padding, so nothing is covered. */
+.q.timed{grid-template-columns:170px 1fr 170px;padding:126px 22px 8px!important}
+.bcdcell{position:absolute;left:50%;top:13px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;z-index:7;pointer-events:none}
+.bcdlbl{display:none}
+.q.timed .bcd{width:104px;height:104px}
+.q.timed .bcd b{font-size:62px;margin-top:-6px}
+.q.timed .bcd small{bottom:13px;font-size:12px}
+.q.timed .bcd circle{stroke-width:9}
+.q .banner{top:-34px}
+/* phones */
+.bcd.ph{width:112px;height:112px;justify-self:center;align-self:center}
+.bcd.ph b{font-size:66px;margin-top:-6px}.bcd.ph small{bottom:15px;font-size:12px}
+.bcd.ph.sm{width:78px;height:78px;box-shadow:0 5px 14px #0009,0 0 0 3px #9fe6ffcc,0 0 20px #5ec8ff88,inset 0 0 18px #0008}
+.bcd.ph.sm b{font-size:46px;margin-top:-5px}.bcd.ph.sm small{display:none}
+.bcd.ph.sm circle{stroke-width:10}
+.bcdrow{display:flex;justify-content:center;align-items:center;min-height:0}
+.qc:has(>.bcdrow){grid-template-rows:auto auto auto minmax(0,1fr)}
+.turnp{grid-template-columns:86px minmax(0,1fr)}
+.q.timed>.qtext{grid-column:2}.q.timed>.diff{grid-column:3}
+.bcd.ph b{font-size:60px}.bcd.ph.sm b{font-size:40px}
+.q.timed .banner.bk{left:25%}
+.q.timed .qtext{font-size:48px}.q.timed .qtext.l2{font-size:36px}.q.timed .qtext.l3{font-size:36px}
+.q.timed .qtext.wait{font-size:60px}

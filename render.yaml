@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: weakest-elf
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js --weakest-elf
+    healthCheckPath: /health
+    envVars:
+      - key: QSET
+        value: silly

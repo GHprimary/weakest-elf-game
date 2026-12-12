@@ -1,0 +1,9 @@
+node_modules/
+logs/
+*.log
+public_url.txt
+.env
+screenshots/
+catalogue/
+mockups/
+*.wav

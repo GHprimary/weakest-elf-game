@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 9001,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "How many reindeer does it take to change a lightbulb?",
+  "answer": "Nine, but Rudolph just holds the ladder",
+  "wrong": [
+   "Zero, the elves do it all",
+   "Exactly one, plus a very tall elf",
+   "None, lightbulbs are for Grinches"
+  ]
+ },
+ {
+  "id": 9002,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What is Santa's favorite kind of music?",
+  "answer": "Wrap music",
+  "wrong": [
+   "Sleigh metal",
+   "Hip-hop-hop-hop",
+   "Reindeer reggae"
+  ]
+ },
+ {
+  "id": 9003,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do snowmen eat for breakfast?",
+  "answer": "Frosted Flakes",
+  "wrong": [
+   "Brrr-itos",
+   "Chilly toast",
+   "Icicle omelets"
+  ]
+ },
+ {
+  "id": 9004,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you call a snowman in July?",
+  "answer": "A puddle",
+  "wrong": [
+   "Sunny Dave",
+   "A hot tub",
+   "Frosty Jr."
+  ]
+ },
+ {
+  "id": 9005,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Who is Santa's favorite singer?",
+  "answer": "Elf-is Presley",
+  "wrong": [
+   "Justin Beaver",
+   "Mariah Scary",
+   "Bruno Mars Bars"
+  ]
+ },
+ {
+  "id": 9006,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do elves learn in school?",
+  "answer": "The elf-abet",
+  "wrong": [
+   "Reindeer rocket science",
+   "Advanced sleigh parking",
+   "Cookie calculus"
+  ]
+ },
+ {
+  "id": 9007,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "How do you greet a snowman?",
+  "answer": "Ice to meet you",
+  "wrong": [
+   "Nice to meat you",
+   "Thaw me up",
+   "Cold hello, bro"
+  ]
+ },
+ {
+  "id": 9008,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "How many cookies can Santa eat before he gets sleepy?",
+  "answer": "Just one more",
+  "wrong": [
+   "Twelve",
+   "Zero, he's lactose intolerant",
+   "All of them and the plate"
+  ]
+ },
+ {
+  "id": 9009,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you get if you cross a snowman with a vampire?",
+  "answer": "Frostbite",
+  "wrong": [
+   "Count Snowula",
+   "Dracula Claus",
+   "Blood orange slush"
+  ]
+ },
+ {
+  "id": 9010,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Which of Santa's reindeer is the best dancer?",
+  "answer": "Dancer, obviously",
+  "wrong": [
+   "Prancer's cousin Gary",
+   "The sleigh itself",
+   "A confused penguin"
+  ]
+ },
+ {
+  "id": 9011,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you call a reindeer wearing earmuffs?",
+  "answer": "Anything you want, he can't hear you",
+  "wrong": [
+   "Muffy",
+   "Deer-ly deaf",
+   "Rudolph in disguise"
+  ]
+ },
+ {
+  "id": 9012,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Where do snowmen keep their money?",
+  "answer": "In a snow bank",
+  "wrong": [
+   "Under the carrot",
+   "In a snow-ve",
+   "The icicle ATM"
+  ]
+ },
+ {
+  "id": 9013,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Why did the Christmas tree go to the barber?",
+  "answer": "It needed a trim",
+  "wrong": [
+   "Its ornaments were unionizing",
+   "It lost a bet with a candle",
+   "To get a haircut for the star"
+  ]
+ },
+ {
+  "id": 9014,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "How does a snowman travel?",
+  "answer": "By icicle",
+  "wrong": [
+   "By melting very slowly",
+   "By frost-class airline",
+   "By sled-ivery drone"
+  ]
+ },
+ {
+  "id": 9015,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you call Santa when he stops moving?",
+  "answer": "Santa Pause",
+  "wrong": [
+   "Claus-trophobic",
+   "Sleepy Nick",
+   "Ho-hold"
+  ]
+ },
+ {
+  "id": 9016,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What is a tree's favorite drink?",
+  "answer": "Root beer",
+  "wrong": [
+   "Spruce juice",
+   "Sap-puccino",
+   "Needle nectar"
+  ]
+ },
+ {
+  "id": 9017,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Why was the snowman looking through the carrots?",
+  "answer": "He was picking his nose",
+  "wrong": [
+   "He lost his keys in there",
+   "Carrot yoga",
+   "Vegetable surveillance"
+  ]
+ },
+ {
+  "id": 9018,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you get if you cross Santa with a detective?",
+  "answer": "Santa Clues",
+  "wrong": [
+   "Sherlock Holly",
+   "Sleuth Claus",
+   "Inspector Jingle"
+  ]
+ },
+ {
+  "id": 9019,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do elves do after school?",
+  "answer": "Their elf-work",
+  "wrong": [
+   "Gnome-work",
+   "Sleigh-work",
+   "Cookie-work"
+  ]
+ },
+ {
+  "id": 9020,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What did one candle say to the other?",
+  "answer": "Let's go out tonight",
+  "wrong": [
+   "I'm feeling hot",
+   "Wax on, wax off",
+   "Who blew out my sleigh?"
+  ]
+ },
+ {
+  "id": 9021,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "Why did the cookie go to the doctor?",
+  "answer": "It felt crumby",
+  "wrong": [
+   "It lost its chips",
+   "It was feeling baked",
+   "It needed more sprinkles"
+  ]
+ },
+ {
+  "id": 9022,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you call a snowman with a six-pack?",
+  "answer": "An abdominal snowman",
+  "wrong": [
+   "Soda-Frosty",
+   "Frosty Lite",
+   "A cooler"
+  ]
+ },
+ {
+  "id": 9023,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do reindeer say before telling a joke?",
+  "answer": "This one will sleigh you",
+  "wrong": [
+   "Herd this one?",
+   "Ho ho hold on",
+   "Antler up"
+  ]
+ },
+ {
+  "id": 9024,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What kind of photos do elves take?",
+  "answer": "Elfies",
+  "wrong": [
+   "Snow-lfies",
+   "Sleigh-fies",
+   "Cookie-grams"
+  ]
+ },
+ {
+  "id": 9025,
+  "difficulty": "easy",
+  "category": "Silly Test Pack",
+  "q": "What do you call a reindeer with no eyes?",
+  "answer": "No-eye-deer",
+  "wrong": [
+   "Blind-ear",
+   "Rudolph on a bad night",
+   "Deer-less"
+  ]
+ },
+ {
+  "id": 9026,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you call an elf who sings?",
+  "answer": "A wrapper",
+  "wrong": [
+   "A caroler-bot",
+   "A choir gnome",
+   "Elfis Jr."
+  ]
+ },
+ {
+  "id": 9027,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What's green, covered in tinsel, and goes ribbit?",
+  "answer": "A mistle-toad",
+  "wrong": [
+   "A holly-frog",
+   "Frosty the Toad",
+   "The Grinch's pet"
+  ]
+ },
+ {
+  "id": 9028,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you get if you eat Christmas decorations?",
+  "answer": "Tinsel-itis",
+  "wrong": [
+   "Bauble bellyache",
+   "Garland gas",
+   "Star burn"
+  ]
+ },
+ {
+  "id": 9029,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What did the stamp say to the Christmas card?",
+  "answer": "Stick with me and we'll go places",
+  "wrong": [
+   "You're so envelope-ing",
+   "Lick me later",
+   "Mail-y Christmas"
+  ]
+ },
+ {
+  "id": 9030,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why does Santa have three gardens?",
+  "answer": "So he can ho, ho, ho",
+  "wrong": [
+   "For growing cookies",
+   "Reindeer salad",
+   "He lost the other two"
+  ]
+ },
+ {
+  "id": 9031,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why was Santa's little helper depressed?",
+  "answer": "He had low elf-esteem",
+  "wrong": [
+   "The sleigh was in the shop",
+   "No more cookies",
+   "He hates tinsel"
+  ]
+ },
+ {
+  "id": 9032,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you call an old snowman?",
+  "answer": "Water",
+  "wrong": [
+   "Frosty Senior",
+   "Grandpa Chill",
+   "A slush puppy"
+  ]
+ },
+ {
+  "id": 9033,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What did one snowman say to the other?",
+  "answer": "Do you smell carrots?",
+  "wrong": [
+   "Nice weather we're having",
+   "Got any coal?",
+   "You look hot"
+  ]
+ },
+ {
+  "id": 9034,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you call Santa's helpers?",
+  "answer": "Subordinate clauses",
+  "wrong": [
+   "Tiny interns",
+   "Elf-employees",
+   "The ho-ho crew"
+  ]
+ },
+ {
+  "id": 9035,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What does Santa suffer from if he gets stuck in a chimney?",
+  "answer": "Claustrophobia",
+  "wrong": [
+   "Soot-itis",
+   "Chimney-envy",
+   "Elf-ache"
+  ]
+ },
+ {
+  "id": 9036,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why did Santa go to music school?",
+  "answer": "To improve his wrapping skills",
+  "wrong": [
+   "To learn jingle bells",
+   "To meet Mariah",
+   "He wanted a sleigh-ring"
+  ]
+ },
+ {
+  "id": 9037,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do reindeer hang on their Christmas trees?",
+  "answer": "Horn-aments",
+  "wrong": [
+   "Hoof-lights",
+   "Antler tinsel",
+   "Carrot stars"
+  ]
+ },
+ {
+  "id": 9038,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Which carol do cows sing?",
+  "answer": "Mooo to the World",
+  "wrong": [
+   "Jingle Bulls",
+   "Silent Moo",
+   "Deck the Stalls"
+  ]
+ },
+ {
+  "id": 9039,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you call a dog that loves Christmas?",
+  "answer": "Santa Paws",
+  "wrong": [
+   "Sleigh-bark",
+   "Woofolph",
+   "Bark Ho Ho"
+  ]
+ },
+ {
+  "id": 9040,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "How does Good King Wenceslas like his pizza?",
+  "answer": "Deep pan, crisp and even",
+  "wrong": [
+   "Extra cheese, extra royal",
+   "With snowflake pepperoni",
+   "Gluten-free and noble"
+  ]
+ },
+ {
+  "id": 9041,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What does Mrs. Claus say when the sky gets cloudy?",
+  "answer": "Looks like rain, dear",
+  "wrong": [
+   "Cue the snow machine",
+   "Time for hot cocoa",
+   "Where's my umbrella-sleigh?"
+  ]
+ },
+ {
+  "id": 9042,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What did Adam say the day before Christmas?",
+  "answer": "It's Christmas, Eve",
+  "wrong": [
+   "Ho ho hold on",
+   "I'm all out of cookies",
+   "Night before what?"
+  ]
+ },
+ {
+  "id": 9043,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Who delivers presents to baby sharks?",
+  "answer": "Santa Jaws",
+  "wrong": [
+   "Sleigh-fin",
+   "Father Fishmas",
+   "Jingle Fins"
+  ]
+ },
+ {
+  "id": 9044,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do you call a cat on the beach at Christmas?",
+  "answer": "Sandy Claws",
+  "wrong": [
+   "Cool cat Santa",
+   "Purr-udolph",
+   "Fur-Noel"
+  ]
+ },
+ {
+  "id": 9045,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why did Rudolph get a bad report card?",
+  "answer": "He went down in history",
+  "wrong": [
+   "Too many red marks",
+   "He flunked glow-ology",
+   "He ate the homework"
+  ]
+ },
+ {
+  "id": 9046,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why did the turkey join the band?",
+  "answer": "It had the drumsticks",
+  "wrong": [
+   "It loved the gobble-solo",
+   "It was bird of the brass",
+   "Free stuffing"
+  ]
+ },
+ {
+  "id": 9047,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What do snowmen wear on their heads?",
+  "answer": "Ice caps",
+  "wrong": [
+   "Frosty fedoras",
+   "Carrot crowns",
+   "Snow berets"
+  ]
+ },
+ {
+  "id": 9048,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "What did the gingerbread man put on his bed?",
+  "answer": "A cookie sheet",
+  "wrong": [
+   "Frosting duvet",
+   "Gumdrop pillows",
+   "A crumb-forter"
+  ]
+ },
+ {
+  "id": 9049,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why do mummies like Christmas?",
+  "answer": "All the wrapping",
+  "wrong": [
+   "They love the tomb-ato soup",
+   "They're always cold",
+   "The presents are bandaged"
+  ]
+ },
+ {
+  "id": 9050,
+  "difficulty": "medium",
+  "category": "Silly Test Pack",
+  "q": "Why are Christmas trees so bad at sewing?",
+  "answer": "They always drop their needles",
+  "wrong": [
+   "Too many pines",
+   "No thread, just tinsel",
+   "They only know the star stitch"
+  ]
+ },
+ {
+  "id": 9051,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa's sleigh visits 3 houses every second. How many houses does it visit in one minute?",
+  "answer": "180",
+  "wrong": [
+   "60",
+   "18",
+   "360"
+  ]
+ },
+ {
+  "id": 9052,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "If 12 elves wrap 12 presents in 12 minutes, how long do 6 elves take to wrap 6 presents?",
+  "answer": "12 minutes",
+  "wrong": [
+   "6 minutes",
+   "24 minutes",
+   "One whole sleigh ride"
+  ]
+ },
+ {
+  "id": 9053,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa eats 3 cookies at every house. He stops at 5 houses. How many cookies is that?",
+  "answer": "15",
+  "wrong": [
+   "8",
+   "35",
+   "15 and a nap"
+  ]
+ },
+ {
+  "id": 9054,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Rudolph's nose blinks once every 2 seconds. How many blinks in one minute?",
+  "answer": "30",
+  "wrong": [
+   "60",
+   "120",
+   "2"
+  ]
+ },
+ {
+  "id": 9055,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A candy cane is 6 inches long and you lick 1 inch every minute. How many minutes until it's gone?",
+  "answer": "6",
+  "wrong": [
+   "60",
+   "1",
+   "It's too tasty to finish"
+  ]
+ },
+ {
+  "id": 9056,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A tree has 100 ornaments. 40 fall off, then the cat knocks off half of the rest. How many are left?",
+  "answer": "30",
+  "wrong": [
+   "60",
+   "50",
+   "20"
+  ]
+ },
+ {
+  "id": 9057,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa naps 2 hours for every 3 cookies. He eats 9 cookies. How many hours does he nap?",
+  "answer": "6",
+  "wrong": [
+   "3",
+   "9",
+   "18"
+  ]
+ },
+ {
+  "id": 9058,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa's sleigh has 4 seats and 7 elves want a ride. How many trips are needed?",
+  "answer": "2",
+  "wrong": [
+   "3",
+   "1",
+   "7"
+  ]
+ },
+ {
+  "id": 9059,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "There are 5 gingerbread men. A hungry kid eats 2. How many are left?",
+  "answer": "3",
+  "wrong": [
+   "2",
+   "5",
+   "Zero, they all ran away"
+  ]
+ },
+ {
+  "id": 9060,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "It takes 1 reindeer 1 minute to eat 1 carrot. How many reindeer eat 9 carrots in 1 minute?",
+  "answer": "9",
+  "wrong": [
+   "1",
+   "3",
+   "81"
+  ]
+ },
+ {
+  "id": 9061,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A sleigh bell rings once every 3 seconds. How many rings in 30 seconds?",
+  "answer": "10",
+  "wrong": [
+   "3",
+   "30",
+   "90"
+  ]
+ },
+ {
+  "id": 9062,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa has 24 presents and gives 6 to each house. How many houses get presents?",
+  "answer": "4",
+  "wrong": [
+   "6",
+   "18",
+   "144"
+  ]
+ },
+ {
+  "id": 9063,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A string of 50 lights has 1/5 burnt out. How many still glow?",
+  "answer": "40",
+  "wrong": [
+   "10",
+   "45",
+   "30"
+  ]
+ },
+ {
+  "id": 9064,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Mrs. Claus bakes 3 trays of 12 cookies, then Santa eats 10. How many are left?",
+  "answer": "26",
+  "wrong": [
+   "36",
+   "10",
+   "2"
+  ]
+ },
+ {
+  "id": 9065,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Rudolph is 3. Dasher is twice his age plus 1. How old is Dasher?",
+  "answer": "7",
+  "wrong": [
+   "6",
+   "8",
+   "9"
+  ]
+ },
+ {
+  "id": 9066,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A snowman melts 1 inch an hour and is 30 inches tall. How many hours until he's gone?",
+  "answer": "30",
+  "wrong": [
+   "15",
+   "1",
+   "60"
+  ]
+ },
+ {
+  "id": 9067,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa's sack holds 1000 toys. He leaves 250 at each of 3 houses. How many are left?",
+  "answer": "250",
+  "wrong": [
+   "750",
+   "0",
+   "100"
+  ]
+ },
+ {
+  "id": 9068,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "4 kids each get 3 presents and the dog gets 1. How many presents under the tree?",
+  "answer": "13",
+  "wrong": [
+   "12",
+   "7",
+   "16"
+  ]
+ },
+ {
+  "id": 9069,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "14 elves each have 2 shoes and 3 shoes get lost. How many shoes are left?",
+  "answer": "25",
+  "wrong": [
+   "28",
+   "11",
+   "31"
+  ]
+ },
+ {
+  "id": 9070,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A gift needs 2 feet of ribbon and you have 11 feet. How many whole gifts can you wrap?",
+  "answer": "5",
+  "wrong": [
+   "6",
+   "4",
+   "22"
+  ]
+ },
+ {
+  "id": 9071,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "How many runners do 5 sleighs have if each has 2?",
+  "answer": "10",
+  "wrong": [
+   "5",
+   "7",
+   "25"
+  ]
+ },
+ {
+  "id": 9072,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "A gingerbread house has 4 walls with 6 gumdrops each. How many gumdrops?",
+  "answer": "24",
+  "wrong": [
+   "10",
+   "16",
+   "46"
+  ]
+ },
+ {
+  "id": 9073,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Santa sneezes 3 times at each of 7 chimneys. How many sneezes?",
+  "answer": "21",
+  "wrong": [
+   "10",
+   "37",
+   "73"
+  ]
+ },
+ {
+  "id": 9074,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "Nine reindeer minus eight reindeer equals what?",
+  "answer": "One lonely reindeer",
+  "wrong": [
+   "Zero, they all left",
+   "A herd of memories",
+   "Eight"
+  ]
+ },
+ {
+  "id": 9075,
+  "difficulty": "hard",
+  "category": "Silly Test Pack",
+  "q": "An elf has 20 candy canes and gives away 1/4 of them. How many does he keep?",
+  "answer": "15",
+  "wrong": [
+   "5",
+   "10",
+   "16"
+  ]
+ },
+ {
+  "id": 9076,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is the airspeed velocity of an unladen reindeer?",
+  "answer": "African or European?",
+  "wrong": [
+   "Seven candy canes per hour",
+   "Exactly 42",
+   "Faster than a cookie disappears"
+  ]
+ },
+ {
+  "id": 9077,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What sound does a snowman make when he sits on a hot stove?",
+  "answer": "Sizzle-sploosh",
+  "wrong": [
+   "Frosty-yelp",
+   "Whoosh-ha-ha",
+   "Squeaky puddle"
+  ]
+ },
+ {
+  "id": 9078,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Who would win a snowball fight: 1,000 elves or one very angry goose?",
+  "answer": "The goose",
+  "wrong": [
+   "The elves, barely",
+   "Nobody, they'd all make cocoa",
+   "The snowballs"
+  ]
+ },
+ {
+  "id": 9079,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What color are a candy cane's feelings on Monday?",
+  "answer": "Striped",
+  "wrong": [
+   "Peppermint green",
+   "Beige",
+   "Sleigh-red with envy"
+  ]
+ },
+ {
+  "id": 9080,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "How many cookies are in a Santa-sized dozen?",
+  "answer": "Thirteen, plus whatever you're hiding",
+  "wrong": [
+   "Twelve",
+   "Twenty-four",
+   "A mountain"
+  ]
+ },
+ {
+  "id": 9081,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is the correct number of marshmallows in a cup of cocoa?",
+  "answer": "All of them",
+  "wrong": [
+   "Four",
+   "Seven and a half",
+   "Marshmallows are optional (they aren't)"
+  ]
+ },
+ {
+  "id": 9082,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What does a polar bear wear to a Christmas party?",
+  "answer": "Nothing, he's already fancy fur",
+  "wrong": [
+   "A bear-ly-there tux",
+   "A snowflake tie",
+   "Penguin pajamas"
+  ]
+ },
+ {
+  "id": 9083,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Which of these is NOT a real part of a sleigh?",
+  "answer": "Turbo boosters",
+  "wrong": [
+   "Runners",
+   "Jingle bells",
+   "Reins"
+  ]
+ },
+ {
+  "id": 9084,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "If a Christmas tree falls in the living room and nobody's home, who takes the blame?",
+  "answer": "The cat, always",
+  "wrong": [
+   "The dog",
+   "Gravity",
+   "The tinsel"
+  ]
+ },
+ {
+  "id": 9085,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What does \"ho ho ho\" mean in elf language?",
+  "answer": "Please pass the cookies",
+  "wrong": [
+   "Good morning",
+   "Where's my hat?",
+   "Nice sweater"
+  ]
+ },
+ {
+  "id": 9086,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Who is secretly in charge of Santa's workshop?",
+  "answer": "The head elf's hamster",
+  "wrong": [
+   "Mrs. Claus's cat",
+   "A very smart snowman",
+   "The reindeer union"
+  ]
+ },
+ {
+  "id": 9087,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "How many sprinkles does it take to make a cookie festive?",
+  "answer": "Yes",
+  "wrong": [
+   "Exactly 87",
+   "At least a handful",
+   "Sprinkles are a lifestyle"
+  ]
+ },
+ {
+  "id": 9088,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is the sound of one reindeer clapping?",
+  "answer": "Clip-clop-clap",
+  "wrong": [
+   "Snow-thing",
+   "Hoof-hoof-hooray",
+   "Silence and glitter"
+  ]
+ },
+ {
+  "id": 9089,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is the best use for a spare Christmas tree?",
+  "answer": "A hat for a giant",
+  "wrong": [
+   "A very green broom",
+   "A coat rack for squirrels",
+   "A salad"
+  ]
+ },
+ {
+  "id": 9090,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Which is heavier: a pound of tinsel or a pound of fruitcake?",
+  "answer": "Same, but the fruitcake feels heavier",
+  "wrong": [
+   "Tinsel, it's sparkly",
+   "Fruitcake, it's a weapon",
+   "Neither, they float"
+  ]
+ },
+ {
+  "id": 9091,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Why can't snowmen play poker?",
+  "answer": "They keep getting cold feet",
+  "wrong": [
+   "No pockets",
+   "They always melt under pressure",
+   "The carrot gives them away"
+  ]
+ },
+ {
+  "id": 9092,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "How can you tell a gingerbread man is cheating?",
+  "answer": "Crumbs on his hands",
+  "wrong": [
+   "Raisin eyes shifting",
+   "He keeps hiding aces in the icing",
+   "He smells like cinnamon"
+  ]
+ },
+ {
+  "id": 9093,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is Santa's secret middle name?",
+  "answer": "Jingleheimer",
+  "wrong": [
+   "Cookiebottom",
+   "Ho-seph",
+   "Fluffernutter"
+  ]
+ },
+ {
+  "id": 9094,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What would Santa order at a drive-thru?",
+  "answer": "Twelve cookies, hold the milk",
+  "wrong": [
+   "A large cocoa, no marshmallows",
+   "Nine carrots",
+   "One sleigh-sized fry"
+  ]
+ },
+ {
+  "id": 9095,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "Which planet do reindeer secretly want to visit?",
+  "answer": "Mars, for the candy bars",
+  "wrong": [
+   "Saturn, for the rings",
+   "Venus, for the sparkle",
+   "The North Planet"
+  ]
+ },
+ {
+  "id": 9096,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What do penguins want for Christmas?",
+  "answer": "Anything, as long as it's cold",
+  "wrong": [
+   "A tuxedo",
+   "Fish-shaped ornaments",
+   "An ice-cream sandwich"
+  ]
+ },
+ {
+  "id": 9097,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is Rudolph's nose password?",
+  "answer": "Glow1234",
+  "wrong": [
+   "RedRedRed",
+   "Hunter2",
+   "HoHoHo!"
+  ]
+ },
+ {
+  "id": 9098,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "How many licks does it take to get to the center of a candy cane?",
+  "answer": "Three, then somebody crunches",
+  "wrong": [
+   "One hundred",
+   "Exactly 1,001",
+   "Candy canes have no center"
+  ]
+ },
+ {
+  "id": 9099,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What is the capital of the North Pole?",
+  "answer": "Elf City",
+  "wrong": [
+   "Santaville",
+   "Frostburg-on-Cocoa",
+   "Candy Cane Heights"
+  ]
+ },
+ {
+  "id": 9100,
+  "difficulty": "expert",
+  "category": "Silly Test Pack",
+  "q": "What do you call a gingerbread house with bad Wi-Fi?",
+  "answer": "A crumby connection",
+  "wrong": [
+   "Buffering Bakery",
+   "Gum-drop-ped",
+   "A cookie without cookies"
+  ]
+ }
+]

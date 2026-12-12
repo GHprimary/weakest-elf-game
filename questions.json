@@ -1,0 +1,5126 @@
+[
+ {
+  "id": 1,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone,\" what is the name of the boy left behind?",
+  "answer": "Kevin",
+  "wrong": [
+   "Buzz",
+   "Fuller",
+   "Marv"
+  ]
+ },
+ {
+  "id": 2,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Who stole Christmas in Dr. Seuss's famous story?",
+  "answer": "The Grinch",
+  "wrong": [
+   "Scrooge",
+   "Jack Frost",
+   "The Burgermeister"
+  ]
+ },
+ {
+  "id": 3,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "How many reindeer pull Santa's sleigh in \"'Twas the Night Before Christmas\"?",
+  "answer": "8",
+  "wrong": [
+   "6",
+   "9",
+   "12"
+  ]
+ },
+ {
+  "id": 4,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "Which reindeer has a very shiny red nose?",
+  "answer": "Rudolph",
+  "wrong": [
+   "Dasher",
+   "Blitzen",
+   "Cupid"
+  ]
+ },
+ {
+  "id": 5,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "Where does Santa Claus live?",
+  "answer": "The North Pole",
+  "wrong": [
+   "The South Pole",
+   "Antarctica",
+   "Hawaii"
+  ]
+ },
+ {
+  "id": 6,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Jingle bells, jingle bells, jingle all the ___\"",
+  "answer": "Way",
+  "wrong": [
+   "Day",
+   "Night",
+   "Sleigh"
+  ]
+ },
+ {
+  "id": 7,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "In \"Frosty the Snowman,\" what brought Frosty to life?",
+  "answer": "An old silk hat",
+  "wrong": [
+   "A magic scarf",
+   "A carrot nose",
+   "A snow globe"
+  ]
+ },
+ {
+  "id": 8,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What do American kids traditionally leave out for Santa?",
+  "answer": "Milk and cookies",
+  "wrong": [
+   "Tea and cake",
+   "Juice and pie",
+   "Soup and crackers"
+  ]
+ },
+ {
+  "id": 9,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What colors are the stripes on a classic candy cane?",
+  "answer": "Red and white",
+  "wrong": [
+   "Green and white",
+   "Red and green",
+   "Blue and white"
+  ]
+ },
+ {
+  "id": 10,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "Which plant do people traditionally kiss under?",
+  "answer": "Mistletoe",
+  "wrong": [
+   "Holly",
+   "Poinsettia",
+   "Ivy"
+  ]
+ },
+ {
+  "id": 11,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What do people hang by the chimney to be filled with goodies?",
+  "answer": "Stockings",
+  "wrong": [
+   "Mittens",
+   "Wreaths",
+   "Scarves"
+  ]
+ },
+ {
+  "id": 12,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" what is the name of Will Ferrell's character?",
+  "answer": "Buddy",
+  "wrong": [
+   "Bernard",
+   "Hermey",
+   "Jingle"
+  ]
+ },
+ {
+  "id": 13,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What does Ralphie want for Christmas in \"A Christmas Story\"?",
+  "answer": "A Red Ryder BB gun",
+  "wrong": [
+   "A bicycle",
+   "A sled",
+   "A football"
+  ]
+ },
+ {
+  "id": 14,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "What did the other reindeer never let Rudolph join in?",
+  "answer": "Reindeer games",
+  "wrong": [
+   "The sleigh team",
+   "The parade",
+   "The choir"
+  ]
+ },
+ {
+  "id": 15,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What is Santa's famous laugh?",
+  "answer": "Ho ho ho",
+  "wrong": [
+   "Ha ha ha",
+   "Hee hee hee",
+   "Yo ho ho"
+  ]
+ },
+ {
+  "id": 16,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What do naughty kids traditionally get in their stocking?",
+  "answer": "Coal",
+  "wrong": [
+   "Rocks",
+   "Socks",
+   "Onions"
+  ]
+ },
+ {
+  "id": 17,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "Gingerbread gets its name and flavor mostly from which spice?",
+  "answer": "Ginger",
+  "wrong": [
+   "Peppermint",
+   "Vanilla",
+   "Lemon"
+  ]
+ },
+ {
+  "id": 18,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What kind of tree is a classic Christmas tree?",
+  "answer": "An evergreen",
+  "wrong": [
+   "An oak",
+   "A maple",
+   "A palm"
+  ]
+ },
+ {
+  "id": 19,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "On what date is Christmas Day?",
+  "answer": "December 25",
+  "wrong": [
+   "December 24",
+   "December 31",
+   "January 6"
+  ]
+ },
+ {
+  "id": 20,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What is December 26 called in the UK?",
+  "answer": "Boxing Day",
+  "wrong": [
+   "Gift Day",
+   "Wrapping Day",
+   "Leftover Day"
+  ]
+ },
+ {
+  "id": 21,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"The Polar Express,\" where is the train headed?",
+  "answer": "The North Pole",
+  "wrong": [
+   "Toyland",
+   "Hollywood",
+   "The Moon"
+  ]
+ },
+ {
+  "id": 22,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "What does \"my true love\" give on the first day of Christmas?",
+  "answer": "A partridge in a pear tree",
+  "wrong": [
+   "Two turtle doves",
+   "Five golden rings",
+   "A French hen"
+  ]
+ },
+ {
+  "id": 23,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"I'm dreaming of a ___ Christmas\"",
+  "answer": "White",
+  "wrong": [
+   "Merry",
+   "Snowy",
+   "Silver"
+  ]
+ },
+ {
+  "id": 24,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What color is the Grinch?",
+  "answer": "Green",
+  "wrong": [
+   "Blue",
+   "Red",
+   "Purple"
+  ]
+ },
+ {
+  "id": 25,
+  "difficulty": "easy",
+  "category": "Winter Movies",
+  "q": "In \"Frozen,\" what is the friendly snowman's name?",
+  "answer": "Olaf",
+  "wrong": [
+   "Sven",
+   "Kristoff",
+   "Frosty"
+  ]
+ },
+ {
+  "id": 26,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What are Santa's little toy-making helpers called?",
+  "answer": "Elves",
+  "wrong": [
+   "Gnomes",
+   "Pixies",
+   "Trolls"
+  ]
+ },
+ {
+  "id": 27,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "Which creamy holiday drink is made with eggs, milk, sugar and nutmeg?",
+  "answer": "Eggnog",
+  "wrong": [
+   "Hot cider",
+   "Lemonade",
+   "Root beer"
+  ]
+ },
+ {
+  "id": 28,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What is most often placed on the very top of a Christmas tree?",
+  "answer": "A star",
+  "wrong": [
+   "A stocking",
+   "A candy cane",
+   "A pinecone"
+  ]
+ },
+ {
+  "id": 29,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "How does Santa traditionally get into houses?",
+  "answer": "Down the chimney",
+  "wrong": [
+   "Through the window",
+   "Through the garage",
+   "Through the mail slot"
+  ]
+ },
+ {
+  "id": 30,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone,\" where is Kevin's family flying to?",
+  "answer": "Paris",
+  "wrong": [
+   "London",
+   "Rome",
+   "Miami"
+  ]
+ },
+ {
+  "id": 31,
+  "difficulty": "easy",
+  "category": "Nature & Science",
+  "q": "What is a baby reindeer called?",
+  "answer": "A calf",
+  "wrong": [
+   "A kid",
+   "A cub",
+   "A joey"
+  ]
+ },
+ {
+  "id": 32,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What are the two classic colors of Christmas?",
+  "answer": "Red and green",
+  "wrong": [
+   "Orange and black",
+   "Blue and yellow",
+   "Pink and purple"
+  ]
+ },
+ {
+  "id": 33,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What flavor is a classic candy cane?",
+  "answer": "Peppermint",
+  "wrong": [
+   "Cherry",
+   "Cinnamon",
+   "Lemon"
+  ]
+ },
+ {
+  "id": 34,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What is Santa's wife usually called?",
+  "answer": "Mrs. Claus",
+  "wrong": [
+   "Mrs. Kringle",
+   "Mrs. Frost",
+   "Mrs. Jolly"
+  ]
+ },
+ {
+  "id": 35,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" Buddy travels to which city to find his dad?",
+  "answer": "New York City",
+  "wrong": [
+   "Chicago",
+   "Boston",
+   "Los Angeles"
+  ]
+ },
+ {
+  "id": 36,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Deck the halls with boughs of ___\"",
+  "answer": "Holly",
+  "wrong": [
+   "Ivy",
+   "Pine",
+   "Mistletoe"
+  ]
+ },
+ {
+  "id": 37,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Silent night, holy night, all is calm, all is ___\"",
+  "answer": "Bright",
+  "wrong": [
+   "Still",
+   "White",
+   "Light"
+  ]
+ },
+ {
+  "id": 38,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Who does the Grinch force to be his \"reindeer\"?",
+  "answer": "His dog Max",
+  "wrong": [
+   "A goat",
+   "A cat",
+   "A moose"
+  ]
+ },
+ {
+  "id": 39,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What are Christmas songs sung door to door called?",
+  "answer": "Carols",
+  "wrong": [
+   "Ballads",
+   "Anthems",
+   "Lullabies"
+  ]
+ },
+ {
+  "id": 40,
+  "difficulty": "easy",
+  "category": "Nature & Science",
+  "q": "What is a snowflake made of?",
+  "answer": "Ice crystals",
+  "wrong": [
+   "Frozen air",
+   "Cotton",
+   "Salt"
+  ]
+ },
+ {
+  "id": 41,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "According to the song, what does Santa check twice?",
+  "answer": "His list",
+  "wrong": [
+   "His sleigh",
+   "The weather",
+   "His beard"
+  ]
+ },
+ {
+  "id": 42,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What are cookies shaped like little people called?",
+  "answer": "Gingerbread men",
+  "wrong": [
+   "Cookie dolls",
+   "Spice kids",
+   "Sugar babies"
+  ]
+ },
+ {
+  "id": 43,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "Which plant with bright red leaves is a popular Christmas decoration?",
+  "answer": "Poinsettia",
+  "wrong": [
+   "Rose",
+   "Tulip",
+   "Daisy"
+  ]
+ },
+ {
+  "id": 44,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Which Muppet plays Bob Cratchit in \"The Muppet Christmas Carol\"?",
+  "answer": "Kermit the Frog",
+  "wrong": [
+   "Fozzie Bear",
+   "Gonzo",
+   "Animal"
+  ]
+ },
+ {
+  "id": 45,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Rudolph the Red-Nosed Reindeer\" (1964), what does Hermey the elf want to be?",
+  "answer": "A dentist",
+  "wrong": [
+   "A doctor",
+   "A singer",
+   "A pilot"
+  ]
+ },
+ {
+  "id": 46,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the title: \"Rockin' Around the Christmas ___\"",
+  "answer": "Tree",
+  "wrong": [
+   "Fire",
+   "Town",
+   "Star"
+  ]
+ },
+ {
+  "id": 47,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the title: \"Have Yourself a Merry Little ___\"",
+  "answer": "Christmas",
+  "wrong": [
+   "Holiday",
+   "Winter",
+   "Snowfall"
+  ]
+ },
+ {
+  "id": 48,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What color is Santa's suit?",
+  "answer": "Red",
+  "wrong": [
+   "Green",
+   "Blue",
+   "Gold"
+  ]
+ },
+ {
+  "id": 49,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What is an Advent calendar used for?",
+  "answer": "Counting down to Christmas",
+  "wrong": [
+   "Tracking New Year's goals",
+   "Planning birthdays",
+   "Counting snow days"
+  ]
+ },
+ {
+  "id": 50,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "A candy cane is shaped like which letter?",
+  "answer": "J",
+  "wrong": [
+   "C",
+   "L",
+   "U"
+  ]
+ },
+ {
+  "id": 51,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"How the Grinch Stole Christmas,\" how many sizes does the Grinch's heart grow?",
+  "answer": "Three",
+  "wrong": [
+   "Two",
+   "Five",
+   "Ten"
+  ]
+ },
+ {
+  "id": 52,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What kind of tree does Charlie Brown pick in \"A Charlie Brown Christmas\"?",
+  "answer": "A small, droopy real tree",
+  "wrong": [
+   "A giant pine",
+   "A pink aluminum tree",
+   "A palm tree"
+  ]
+ },
+ {
+  "id": 53,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What job does Rudolph get on one foggy Christmas Eve?",
+  "answer": "Guiding Santa's sleigh",
+  "wrong": [
+   "Wrapping presents",
+   "Baking cookies",
+   "Delivering mail"
+  ]
+ },
+ {
+  "id": 54,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Who is \"comin' to town\" in the famous song?",
+  "answer": "Santa Claus",
+  "wrong": [
+   "Frosty",
+   "Rudolph",
+   "Jack Frost"
+  ]
+ },
+ {
+  "id": 55,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "In \"Frosty the Snowman,\" what kind of nose does Frosty have?",
+  "answer": "A button nose",
+  "wrong": [
+   "A carrot nose",
+   "A coal nose",
+   "A pebble nose"
+  ]
+ },
+ {
+  "id": 56,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What do you call a ring of evergreen hung on a front door?",
+  "answer": "A wreath",
+  "wrong": [
+   "A garland",
+   "A halo",
+   "A bouquet"
+  ]
+ },
+ {
+  "id": 57,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What shiny metallic strands are draped on Christmas trees?",
+  "answer": "Tinsel",
+  "wrong": [
+   "Ribbon",
+   "Twine",
+   "Yarn"
+  ]
+ },
+ {
+  "id": 58,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "Which nuts are \"roasting on an open fire\" in the classic song?",
+  "answer": "Chestnuts",
+  "wrong": [
+   "Peanuts",
+   "Walnuts",
+   "Almonds"
+  ]
+ },
+ {
+  "id": 59,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What is the name of the Grinch's town?",
+  "answer": "Whoville",
+  "wrong": [
+   "Snowville",
+   "Christmastown",
+   "Grinchton"
+  ]
+ },
+ {
+  "id": 60,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What do the burglars in \"Home Alone\" call themselves?",
+  "answer": "The Wet Bandits",
+  "wrong": [
+   "The Sticky Thieves",
+   "The Snow Robbers",
+   "The Night Crooks"
+  ]
+ },
+ {
+  "id": 61,
+  "difficulty": "easy",
+  "category": "Nature & Science",
+  "q": "Which animals pull Santa's sleigh?",
+  "answer": "Reindeer",
+  "wrong": [
+   "Horses",
+   "Moose",
+   "Huskies"
+  ]
+ },
+ {
+  "id": 62,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Jingle bell, jingle bell, jingle bell ___\"",
+  "answer": "Rock",
+  "wrong": [
+   "Roll",
+   "Time",
+   "Swing"
+  ]
+ },
+ {
+  "id": 63,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What is Scrooge's first name in \"A Christmas Carol\"?",
+  "answer": "Ebenezer",
+  "wrong": [
+   "Jacob",
+   "Bob",
+   "Fred"
+  ]
+ },
+ {
+  "id": 64,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What is the evening of December 24 called?",
+  "answer": "Christmas Eve",
+  "wrong": [
+   "Advent Night",
+   "Yule Morning",
+   "Boxing Eve"
+  ]
+ },
+ {
+  "id": 65,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "Which cookies are usually cut into shapes and decorated with icing and sprinkles?",
+  "answer": "Sugar cookies",
+  "wrong": [
+   "Biscotti",
+   "Fortune cookies",
+   "Oatmeal cookies"
+  ]
+ },
+ {
+  "id": 66,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What do kids traditionally send to Santa to ask for gifts?",
+  "answer": "Letters",
+  "wrong": [
+   "Telegrams",
+   "Pizza",
+   "Seashells"
+  ]
+ },
+ {
+  "id": 67,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"The Santa Clause,\" what happens to Scott Calvin after he puts on the suit?",
+  "answer": "He becomes Santa",
+  "wrong": [
+   "He becomes an elf",
+   "He turns into a reindeer",
+   "He shrinks"
+  ]
+ },
+ {
+  "id": 68,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Dashing through the snow in a one-horse open ___\"",
+  "answer": "Sleigh",
+  "wrong": [
+   "Sled",
+   "Cart",
+   "Wagon"
+  ]
+ },
+ {
+  "id": 69,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "Where are wrapped gifts usually placed?",
+  "answer": "Under the Christmas tree",
+  "wrong": [
+   "Under the bed",
+   "On the roof",
+   "In the bathtub"
+  ]
+ },
+ {
+  "id": 70,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "A \"Yule log\" dessert is usually what?",
+  "answer": "A rolled chocolate cake",
+  "wrong": [
+   "A pie",
+   "A cookie",
+   "A pudding cup"
+  ]
+ },
+ {
+  "id": 71,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "\"You'll shoot your eye out!\" is a famous line from which movie?",
+  "answer": "A Christmas Story",
+  "wrong": [
+   "Home Alone",
+   "Elf",
+   "Jingle All the Way"
+  ]
+ },
+ {
+  "id": 72,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Who sings the 1994 hit \"All I Want for Christmas Is You\"?",
+  "answer": "Mariah Carey",
+  "wrong": [
+   "Whitney Houston",
+   "Celine Dion",
+   "Madonna"
+  ]
+ },
+ {
+  "id": 73,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Which singer is famous for \"Blue Christmas\"?",
+  "answer": "Elvis Presley",
+  "wrong": [
+   "Frank Sinatra",
+   "Bing Crosby",
+   "Johnny Cash"
+  ]
+ },
+ {
+  "id": 74,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Which singer is most famous for \"White Christmas\"?",
+  "answer": "Bing Crosby",
+  "wrong": [
+   "Elvis Presley",
+   "Dean Martin",
+   "Michael Jackson"
+  ]
+ },
+ {
+  "id": 75,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What treat do many kids leave out for Santa's reindeer?",
+  "answer": "Carrots",
+  "wrong": [
+   "Pizza",
+   "Cookies dipped in milk",
+   "Popcorn"
+  ]
+ },
+ {
+  "id": 76,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "At British Christmas dinners, what do people pull apart with a \"bang\"?",
+  "answer": "Christmas crackers",
+  "wrong": [
+   "Party poppers",
+   "Balloons",
+   "Wishbones"
+  ]
+ },
+ {
+  "id": 77,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What is the most traditional main dish of a British Christmas dinner?",
+  "answer": "Roast turkey",
+  "wrong": [
+   "Pizza",
+   "Lasagna",
+   "Tacos"
+  ]
+ },
+ {
+  "id": 78,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"Let it snow! Let it snow! Let it ___!\"",
+  "answer": "Snow",
+  "wrong": [
+   "Go",
+   "Blow",
+   "Glow"
+  ]
+ },
+ {
+  "id": 79,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What does Santa ride to deliver presents?",
+  "answer": "A sleigh",
+  "wrong": [
+   "A motorcycle",
+   "A hot air balloon",
+   "A train"
+  ]
+ },
+ {
+  "id": 80,
+  "difficulty": "easy",
+  "category": "Nature & Science",
+  "q": "Which red-breasted bird often appears on British Christmas cards?",
+  "answer": "The robin",
+  "wrong": [
+   "The pigeon",
+   "The parrot",
+   "The flamingo"
+  ]
+ },
+ {
+  "id": 81,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Which actor plays Kevin in \"Home Alone\"?",
+  "answer": "Macaulay Culkin",
+  "wrong": [
+   "Elijah Wood",
+   "Haley Joel Osment",
+   "Jonathan Taylor Thomas"
+  ]
+ },
+ {
+  "id": 82,
+  "difficulty": "easy",
+  "category": "Winter Movies",
+  "q": "What is the name of Kristoff's reindeer in \"Frozen\"?",
+  "answer": "Sven",
+  "wrong": [
+   "Rudolph",
+   "Olaf",
+   "Hans"
+  ]
+ },
+ {
+  "id": 83,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "Which hot drink is often topped with marshmallows?",
+  "answer": "Hot chocolate",
+  "wrong": [
+   "Coffee",
+   "Green tea",
+   "Lemonade"
+  ]
+ },
+ {
+  "id": 84,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What does a nativity scene show?",
+  "answer": "The birth of Jesus",
+  "wrong": [
+   "A Santa parade",
+   "A snow fort",
+   "A reindeer race"
+  ]
+ },
+ {
+  "id": 85,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "Which of these is another name for Santa Claus?",
+  "answer": "Saint Nick",
+  "wrong": [
+   "Saint Pat",
+   "Father Time",
+   "Jack Frost"
+  ]
+ },
+ {
+  "id": 86,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"The Nightmare Before Christmas,\" who is the Pumpkin King?",
+  "answer": "Jack Skellington",
+  "wrong": [
+   "Oogie Boogie",
+   "Zero",
+   "Dr. Finkelstein"
+  ]
+ },
+ {
+  "id": 87,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "What is Jack Skellington's ghost dog named?",
+  "answer": "Zero",
+  "wrong": [
+   "Max",
+   "Ghostly",
+   "Bones"
+  ]
+ },
+ {
+  "id": 88,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What is a \"Secret Santa\"?",
+  "answer": "A gift exchange where givers stay hidden",
+  "wrong": [
+   "Santa's undercover twin",
+   "A spy movie",
+   "A cookie recipe"
+  ]
+ },
+ {
+  "id": 89,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Who wrote and sang \"Feliz Navidad\"?",
+  "answer": "José Feliciano",
+  "wrong": [
+   "Ricky Martin",
+   "Julio Iglesias",
+   "Marc Anthony"
+  ]
+ },
+ {
+  "id": 90,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "Where do Santa's elves build the toys?",
+  "answer": "Santa's workshop",
+  "wrong": [
+   "The toy mall",
+   "An igloo",
+   "The barn"
+  ]
+ },
+ {
+  "id": 91,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Jingle All the Way,\" which toy is Arnold Schwarzenegger desperate to buy?",
+  "answer": "Turbo-Man",
+  "wrong": [
+   "Buzz Lightyear",
+   "Tickle Me Elmo",
+   "Robo-Ranger"
+  ]
+ },
+ {
+  "id": 92,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Which little Who befriends the Grinch?",
+  "answer": "Cindy Lou Who",
+  "wrong": [
+   "Martha May Who",
+   "Betty Lou Who",
+   "Annie Who"
+  ]
+ },
+ {
+  "id": 93,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the title: \"Walking in a Winter ___\"",
+  "answer": "Wonderland",
+  "wrong": [
+   "Snowland",
+   "Fairyland",
+   "Dreamland"
+  ]
+ },
+ {
+  "id": 94,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the title: \"It's Beginning to Look a Lot Like ___\"",
+  "answer": "Christmas",
+  "wrong": [
+   "Winter",
+   "Snowfall",
+   "Santa"
+  ]
+ },
+ {
+  "id": 95,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"The Polar Express,\" what is the first gift of Christmas the boy receives?",
+  "answer": "A sleigh bell",
+  "wrong": [
+   "A train ticket",
+   "A snow globe",
+   "A teddy bear"
+  ]
+ },
+ {
+  "id": 96,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "In Australia, Christmas happens during which season?",
+  "answer": "Summer",
+  "wrong": [
+   "Winter",
+   "Spring",
+   "Autumn"
+  ]
+ },
+ {
+  "id": 97,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Which song includes \"He's making a list and checking it twice\"?",
+  "answer": "Santa Claus Is Comin' to Town",
+  "wrong": [
+   "Jingle Bells",
+   "Frosty the Snowman",
+   "Silver Bells"
+  ]
+ },
+ {
+  "id": 98,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric from \"Silver Bells\": \"It's Christmas time in the ___\"",
+  "answer": "City",
+  "wrong": [
+   "Country",
+   "Mountains",
+   "Village"
+  ]
+ },
+ {
+  "id": 99,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Which miserly character is visited by three ghosts?",
+  "answer": "Ebenezer Scrooge",
+  "wrong": [
+   "Mr. Potter",
+   "The Grinch",
+   "Mr. Burns"
+  ]
+ },
+ {
+  "id": 100,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "Which 2003 movie stars Will Ferrell as a human raised by elves?",
+  "answer": "Elf",
+  "wrong": [
+   "Fred Claus",
+   "Jingle All the Way",
+   "The Santa Clause"
+  ]
+ },
+ {
+  "id": 101,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What is Santa called in the UK?",
+  "answer": "Father Christmas",
+  "wrong": [
+   "Uncle Yule",
+   "Sir Gifts",
+   "King Holly"
+  ]
+ },
+ {
+  "id": 102,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What are gingerbread houses usually \"glued\" together with?",
+  "answer": "Icing",
+  "wrong": [
+   "Peanut butter",
+   "Honey",
+   "Tape"
+  ]
+ },
+ {
+  "id": 103,
+  "difficulty": "easy",
+  "category": "Christmas Songs",
+  "q": "Finish the lyric: \"We wish you a merry Christmas and a happy ___\"",
+  "answer": "New Year",
+  "wrong": [
+   "Holiday",
+   "Birthday",
+   "Winter"
+  ]
+ },
+ {
+  "id": 104,
+  "difficulty": "easy",
+  "category": "Santa Lore",
+  "q": "What's the name of the reindeer games' outcast with the glowing nose?",
+  "answer": "Rudolph",
+  "wrong": [
+   "Clarice",
+   "Hermey",
+   "Yukon"
+  ]
+ },
+ {
+  "id": 105,
+  "difficulty": "easy",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone,\" what does Kevin put on his face after shaving that makes him scream?",
+  "answer": "Aftershave",
+  "wrong": [
+   "Toothpaste",
+   "Shaving cream",
+   "Ice"
+  ]
+ },
+ {
+  "id": 106,
+  "difficulty": "easy",
+  "category": "Christmas Food",
+  "q": "What do you call the decorated Christmas cookie house made of gingerbread?",
+  "answer": "A gingerbread house",
+  "wrong": [
+   "A cookie castle",
+   "A candy cabin",
+   "A sugar shack"
+  ]
+ },
+ {
+  "id": 107,
+  "difficulty": "easy",
+  "category": "Nature & Science",
+  "q": "What is the name for long hanging spikes of ice?",
+  "answer": "Icicles",
+  "wrong": [
+   "Snowballs",
+   "Glaciers",
+   "Frostbites"
+  ]
+ },
+ {
+  "id": 108,
+  "difficulty": "easy",
+  "category": "Traditions",
+  "q": "What do families often hang on their trees that are round and shiny?",
+  "answer": "Ornaments",
+  "wrong": [
+   "Plates",
+   "Coins",
+   "Buttons"
+  ]
+ },
+ {
+  "id": 109,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone,\" what is the gangster movie Kevin watches?",
+  "answer": "Angels with Filthy Souls",
+  "wrong": [
+   "Dirty Hands",
+   "Gangsters of Chicago",
+   "Bad Guys Wear Black"
+  ]
+ },
+ {
+  "id": 110,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "What is the name of the angel in \"It's a Wonderful Life\"?",
+  "answer": "Clarence",
+  "wrong": [
+   "Gabriel",
+   "Michael",
+   "Harold"
+  ]
+ },
+ {
+  "id": 111,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"It's a Wonderful Life,\" what happens every time a bell rings?",
+  "answer": "An angel gets his wings",
+  "wrong": [
+   "A baby is born",
+   "Snow falls",
+   "A wish comes true"
+  ]
+ },
+ {
+  "id": 112,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" what is the name of Buddy's father?",
+  "answer": "Walter Hobbs",
+  "wrong": [
+   "Michael Hobbs",
+   "Leon Hobbs",
+   "Miles Finch"
+  ]
+ },
+ {
+  "id": 113,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who plays Buddy's father in \"Elf\"?",
+  "answer": "James Caan",
+  "wrong": [
+   "Robert De Niro",
+   "Ed Asner",
+   "Bob Newhart"
+  ]
+ },
+ {
+  "id": 114,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "What is the family's last name in \"National Lampoon's Christmas Vacation\"?",
+  "answer": "Griswold",
+  "wrong": [
+   "Kringle",
+   "McCallister",
+   "Parker"
+  ]
+ },
+ {
+  "id": 115,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Christmas Vacation,\" what does Clark get instead of a bonus?",
+  "answer": "A Jelly of the Month Club membership",
+  "wrong": [
+   "A fruitcake",
+   "A gift card",
+   "A turkey"
+  ]
+ },
+ {
+  "id": 116,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"A Christmas Story,\" what \"major award\" does Ralphie's dad win?",
+  "answer": "A leg lamp",
+  "wrong": [
+   "A turkey",
+   "A new car",
+   "A bowling trophy"
+  ]
+ },
+ {
+  "id": 117,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"A Christmas Story,\" what does Flick get stuck to the flagpole?",
+  "answer": "His tongue",
+  "wrong": [
+   "His glove",
+   "His scarf",
+   "His hand"
+  ]
+ },
+ {
+  "id": 118,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "The McCallisters in \"Home Alone\" live in a suburb of which city?",
+  "answer": "Chicago",
+  "wrong": [
+   "Boston",
+   "New York",
+   "Detroit"
+  ]
+ },
+ {
+  "id": 119,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone 2,\" which city is Kevin lost in?",
+  "answer": "New York City",
+  "wrong": [
+   "Miami",
+   "Paris",
+   "Los Angeles"
+  ]
+ },
+ {
+  "id": 120,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who plays Scott Calvin in \"The Santa Clause\"?",
+  "answer": "Tim Allen",
+  "wrong": [
+   "Steve Martin",
+   "Chevy Chase",
+   "Billy Crystal"
+  ]
+ },
+ {
+  "id": 121,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "What is the name of the Grinch's dog?",
+  "answer": "Max",
+  "wrong": [
+   "Spot",
+   "Buster",
+   "Rex"
+  ]
+ },
+ {
+  "id": 122,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Which 1947 film features a trial to prove Kris Kringle is the real Santa?",
+  "answer": "Miracle on 34th Street",
+  "wrong": [
+   "It's a Wonderful Life",
+   "White Christmas",
+   "Holiday Inn"
+  ]
+ },
+ {
+  "id": 123,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Miracle on 34th Street,\" which store hires Kris Kringle?",
+  "answer": "Macy's",
+  "wrong": [
+   "Gimbels",
+   "Saks",
+   "Bloomingdale's"
+  ]
+ },
+ {
+  "id": 124,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who voices the conductor in \"The Polar Express\"?",
+  "answer": "Tom Hanks",
+  "wrong": [
+   "Jim Carrey",
+   "Robin Williams",
+   "Tim Allen"
+  ]
+ },
+ {
+  "id": 125,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who plays the Grinch in the 2000 live-action movie?",
+  "answer": "Jim Carrey",
+  "wrong": [
+   "Mike Myers",
+   "Eddie Murphy",
+   "Steve Carell"
+  ]
+ },
+ {
+  "id": 126,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who voices the Grinch in the 2018 animated movie?",
+  "answer": "Benedict Cumberbatch",
+  "wrong": [
+   "Jim Carrey",
+   "Steve Carell",
+   "Chris Pratt"
+  ]
+ },
+ {
+  "id": 127,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" which department store does Buddy work at?",
+  "answer": "Gimbels",
+  "wrong": [
+   "Macy's",
+   "Sears",
+   "Nordstrom"
+  ]
+ },
+ {
+  "id": 128,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who does Buddy fall for in \"Elf\"?",
+  "answer": "Jovie",
+  "wrong": [
+   "Emily",
+   "Deb",
+   "Carolyn"
+  ]
+ },
+ {
+  "id": 129,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who is the villain in \"Die Hard\"?",
+  "answer": "Hans Gruber",
+  "wrong": [
+   "Karl",
+   "Harry Ellis",
+   "Al Powell"
+  ]
+ },
+ {
+  "id": 130,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Die Hard,\" which building is taken over?",
+  "answer": "Nakatomi Plaza",
+  "wrong": [
+   "Wayne Tower",
+   "Hudson Plaza",
+   "Stark Tower"
+  ]
+ },
+ {
+  "id": 131,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "What is the name of Kevin's mean older brother in \"Home Alone\"?",
+  "answer": "Buzz",
+  "wrong": [
+   "Fuller",
+   "Jeff",
+   "Rod"
+  ]
+ },
+ {
+  "id": 132,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Who plays the Prime Minister in \"Love Actually\"?",
+  "answer": "Hugh Grant",
+  "wrong": [
+   "Colin Firth",
+   "Alan Rickman",
+   "Bill Nighy"
+  ]
+ },
+ {
+  "id": 133,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "Which Muppet narrates \"The Muppet Christmas Carol\" as Charles Dickens?",
+  "answer": "Gonzo",
+  "wrong": [
+   "Kermit",
+   "Fozzie",
+   "Animal"
+  ]
+ },
+ {
+  "id": 134,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Rudolph\" (1964), what is the Abominable Snow Monster nicknamed?",
+  "answer": "The Bumble",
+  "wrong": [
+   "The Yeti",
+   "Bigfoot",
+   "The Snow Beast"
+  ]
+ },
+ {
+  "id": 135,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Rudolph\" (1964), who narrates the story?",
+  "answer": "Sam the Snowman",
+  "wrong": [
+   "Frosty",
+   "Olaf",
+   "Jack Frost"
+  ]
+ },
+ {
+  "id": 136,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Klaus\" (2019), what is Jesper's job?",
+  "answer": "Postman",
+  "wrong": [
+   "Toymaker",
+   "Teacher",
+   "Woodcutter"
+  ]
+ },
+ {
+  "id": 137,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"The Nightmare Before Christmas,\" which town is Jack from?",
+  "answer": "Halloween Town",
+  "wrong": [
+   "Christmas Town",
+   "Thanksgiving Town",
+   "Easter Town"
+  ]
+ },
+ {
+  "id": 138,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "What gift comes on the fifth day of Christmas?",
+  "answer": "Five golden rings",
+  "wrong": [
+   "Five French hens",
+   "Five calling birds",
+   "Five swans a-swimming"
+  ]
+ },
+ {
+  "id": 139,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "How many lords are a-leaping in \"The Twelve Days of Christmas\"?",
+  "answer": "Ten",
+  "wrong": [
+   "Eight",
+   "Nine",
+   "Twelve"
+  ]
+ },
+ {
+  "id": 140,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Who sang \"Rockin' Around the Christmas Tree\" (1958)?",
+  "answer": "Brenda Lee",
+  "wrong": [
+   "Patsy Cline",
+   "Doris Day",
+   "Connie Francis"
+  ]
+ },
+ {
+  "id": 141,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Who sang \"Jingle Bell Rock\" (1957)?",
+  "answer": "Bobby Helms",
+  "wrong": [
+   "Chuck Berry",
+   "Elvis Presley",
+   "Buddy Holly"
+  ]
+ },
+ {
+  "id": 142,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Last Christmas\" was a hit for which duo?",
+  "answer": "Wham!",
+  "wrong": [
+   "Hall & Oates",
+   "Simon & Garfunkel",
+   "Roxette"
+  ]
+ },
+ {
+  "id": 143,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Do They Know It's Christmas?\" was recorded by which charity supergroup?",
+  "answer": "Band Aid",
+  "wrong": [
+   "Live Aid",
+   "USA for Africa",
+   "We Are the World"
+  ]
+ },
+ {
+  "id": 144,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Which of these is one of Santa's original eight reindeer?",
+  "answer": "Vixen",
+  "wrong": [
+   "Rocket",
+   "Twinkle",
+   "Sparky"
+  ]
+ },
+ {
+  "id": 145,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Chestnuts roasting on an open fire\" opens which song?",
+  "answer": "The Christmas Song",
+  "wrong": [
+   "Winter Wonderland",
+   "Silver Bells",
+   "Let It Snow"
+  ]
+ },
+ {
+  "id": 146,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"The Christmas Song\" is most famously sung by?",
+  "answer": "Nat King Cole",
+  "wrong": [
+   "Bing Crosby",
+   "Perry Como",
+   "Andy Williams"
+  ]
+ },
+ {
+  "id": 147,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Who first recorded \"It's the Most Wonderful Time of the Year\"?",
+  "answer": "Andy Williams",
+  "wrong": [
+   "Frank Sinatra",
+   "Dean Martin",
+   "Tony Bennett"
+  ]
+ },
+ {
+  "id": 148,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "In \"Grandma Got Run Over by a Reindeer,\" what had Grandma forgotten?",
+  "answer": "Her medication",
+  "wrong": [
+   "Her purse",
+   "The presents",
+   "Her glasses"
+  ]
+ },
+ {
+  "id": 149,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Which carol includes \"Fa la la la la\"?",
+  "answer": "Deck the Halls",
+  "wrong": [
+   "Joy to the World",
+   "O Holy Night",
+   "Silent Night"
+  ]
+ },
+ {
+  "id": 150,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Silent Night\" was originally written in which language?",
+  "answer": "German",
+  "wrong": [
+   "English",
+   "Latin",
+   "French"
+  ]
+ },
+ {
+  "id": 151,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "What is \"O Tannenbaum\" about?",
+  "answer": "A Christmas tree",
+  "wrong": [
+   "A star",
+   "A bell",
+   "A snowman"
+  ]
+ },
+ {
+  "id": 152,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Now bring us some figgy pudding\" is from which song?",
+  "answer": "We Wish You a Merry Christmas",
+  "wrong": [
+   "Deck the Halls",
+   "Good King Wenceslas",
+   "The Holly and the Ivy"
+  ]
+ },
+ {
+  "id": 153,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "In \"Winter Wonderland,\" who do we pretend the snowman is?",
+  "answer": "Parson Brown",
+  "wrong": [
+   "Mr. Frost",
+   "Santa Claus",
+   "Old Saint Nick"
+  ]
+ },
+ {
+  "id": 154,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "What sound does the Little Drummer Boy make?",
+  "answer": "Pa rum pum pum pum",
+  "wrong": [
+   "Rum tum tum",
+   "Ba dum dum",
+   "Tap tap tap"
+  ]
+ },
+ {
+  "id": 155,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "Which reindeer's name means \"thunder\" in German?",
+  "answer": "Donner",
+  "wrong": [
+   "Blitzen",
+   "Comet",
+   "Cupid"
+  ]
+ },
+ {
+  "id": 156,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "\"A Visit from St. Nicholas\" is usually credited to which poet?",
+  "answer": "Clement Clarke Moore",
+  "wrong": [
+   "Charles Dickens",
+   "Washington Irving",
+   "L. Frank Baum"
+  ]
+ },
+ {
+  "id": 157,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "In the famous poem, how is St. Nick's sleigh described?",
+  "answer": "Miniature",
+  "wrong": [
+   "Golden",
+   "Enormous",
+   "Glowing"
+  ]
+ },
+ {
+  "id": 158,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "In \"'Twas the Night Before Christmas,\" what danced in the children's heads?",
+  "answer": "Visions of sugar-plums",
+  "wrong": [
+   "Snowflakes",
+   "Toy soldiers",
+   "Candy canes"
+  ]
+ },
+ {
+  "id": 159,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "Santa Claus is based on which saint?",
+  "answer": "Saint Nicholas",
+  "wrong": [
+   "Saint Patrick",
+   "Saint Valentine",
+   "Saint George"
+  ]
+ },
+ {
+  "id": 160,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "What does NORAD famously track every Christmas Eve?",
+  "answer": "Santa's sleigh",
+  "wrong": [
+   "Snowstorms",
+   "Flights to the North Pole",
+   "Reindeer herds"
+  ]
+ },
+ {
+  "id": 161,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "Which country's Lapland region claims to be Santa's home, at Rovaniemi?",
+  "answer": "Finland",
+  "wrong": [
+   "Norway",
+   "Sweden",
+   "Denmark"
+  ]
+ },
+ {
+  "id": 162,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "In the poem, what did Santa's belly shake like when he laughed?",
+  "answer": "A bowl full of jelly",
+  "wrong": [
+   "A sack of snow",
+   "A pudding",
+   "A drum"
+  ]
+ },
+ {
+  "id": 163,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In Mexico, what are the nine nights of Christmas processions called?",
+  "answer": "Las Posadas",
+  "wrong": [
+   "Día de Muertos",
+   "Quinceañera",
+   "Las Mañanitas"
+  ]
+ },
+ {
+  "id": 164,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "Which Italian Christmas witch brings gifts on Epiphany?",
+  "answer": "La Befana",
+  "wrong": [
+   "La Strega",
+   "Bella Notte",
+   "Nonna Natale"
+  ]
+ },
+ {
+  "id": 165,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In Japan, which fast-food chain is a hugely popular Christmas meal?",
+  "answer": "KFC",
+  "wrong": [
+   "McDonald's",
+   "Burger King",
+   "Pizza Hut"
+  ]
+ },
+ {
+  "id": 166,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In the Netherlands, Sinterklaas famously arrives by what?",
+  "answer": "Steamboat",
+  "wrong": [
+   "Sleigh",
+   "Train",
+   "Hot air balloon"
+  ]
+ },
+ {
+  "id": 167,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In which country did the decorated Christmas tree tradition begin?",
+  "answer": "Germany",
+  "wrong": [
+   "England",
+   "USA",
+   "France"
+  ]
+ },
+ {
+  "id": 168,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "The poinsettia originally comes from which country?",
+  "answer": "Mexico",
+  "wrong": [
+   "Brazil",
+   "Spain",
+   "Peru"
+  ]
+ },
+ {
+  "id": 169,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "Which royal couple made Christmas trees popular in Victorian England?",
+  "answer": "Queen Victoria and Prince Albert",
+  "wrong": [
+   "Henry VIII and Anne Boleyn",
+   "George III and Charlotte",
+   "Elizabeth II and Philip"
+  ]
+ },
+ {
+  "id": 170,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In which country do people hide their brooms on Christmas Eve so witches can't ride them?",
+  "answer": "Norway",
+  "wrong": [
+   "Spain",
+   "Ireland",
+   "Portugal"
+  ]
+ },
+ {
+  "id": 171,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In Iceland, how many Yule Lads visit children before Christmas?",
+  "answer": "13",
+  "wrong": [
+   "12",
+   "7",
+   "24"
+  ]
+ },
+ {
+  "id": 172,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In Austria and Germany, which horned creature punishes naughty children?",
+  "answer": "Krampus",
+  "wrong": [
+   "Grinch",
+   "Belsnickel",
+   "Bumble"
+  ]
+ },
+ {
+  "id": 173,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "What does \"Feliz Navidad\" mean?",
+  "answer": "Merry Christmas",
+  "wrong": [
+   "Happy New Year",
+   "Good night",
+   "Peace on earth"
+  ]
+ },
+ {
+  "id": 174,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "\"Joyeux Noël\" means Merry Christmas in which language?",
+  "answer": "French",
+  "wrong": [
+   "Spanish",
+   "Italian",
+   "Portuguese"
+  ]
+ },
+ {
+  "id": 175,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "\"Buon Natale\" means Merry Christmas in which language?",
+  "answer": "Italian",
+  "wrong": [
+   "Spanish",
+   "French",
+   "Romanian"
+  ]
+ },
+ {
+  "id": 176,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "\"Frohe Weihnachten\" means Merry Christmas in which language?",
+  "answer": "German",
+  "wrong": [
+   "Dutch",
+   "Swedish",
+   "Danish"
+  ]
+ },
+ {
+  "id": 177,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "On what date is Epiphany, or Three Kings' Day?",
+  "answer": "January 6",
+  "wrong": [
+   "December 26",
+   "January 1",
+   "December 31"
+  ]
+ },
+ {
+  "id": 178,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "According to legend, which ornament is hidden on the tree for the finder to win a gift?",
+  "answer": "A pickle",
+  "wrong": [
+   "A walnut",
+   "A mouse",
+   "A mushroom"
+  ]
+ },
+ {
+  "id": 179,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "In Ukrainian legend, what decoration brings good luck after it appears on a poor family's tree?",
+  "answer": "A spider web",
+  "wrong": [
+   "A pickle",
+   "A horseshoe",
+   "A bell"
+  ]
+ },
+ {
+  "id": 180,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "Which spice is traditionally sprinkled on top of eggnog?",
+  "answer": "Nutmeg",
+  "wrong": [
+   "Paprika",
+   "Cumin",
+   "Oregano"
+  ]
+ },
+ {
+  "id": 181,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "Which British dessert is often set on fire with brandy before serving?",
+  "answer": "Christmas pudding",
+  "wrong": [
+   "Trifle",
+   "Shortbread",
+   "Sponge cake"
+  ]
+ },
+ {
+  "id": 182,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What are British mince pies filled with today?",
+  "answer": "Dried fruit and spices",
+  "wrong": [
+   "Ground beef",
+   "Chocolate",
+   "Cheese"
+  ]
+ },
+ {
+  "id": 183,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What is \"panettone\"?",
+  "answer": "An Italian sweet bread",
+  "wrong": [
+   "A Spanish ham",
+   "A French cheese",
+   "A German sausage"
+  ]
+ },
+ {
+  "id": 184,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "\"Stollen\" is a Christmas fruit bread from which country?",
+  "answer": "Germany",
+  "wrong": [
+   "Italy",
+   "Sweden",
+   "Greece"
+  ]
+ },
+ {
+  "id": 185,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What is a \"bûche de Noël\"?",
+  "answer": "A Yule log cake",
+  "wrong": [
+   "A Christmas soup",
+   "A gingerbread house",
+   "A cheese platter"
+  ]
+ },
+ {
+  "id": 186,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What is the Italian-American Christmas Eve seafood dinner called?",
+  "answer": "Feast of the Seven Fishes",
+  "wrong": [
+   "Feast of Twelve Shrimps",
+   "Three Lobster Night",
+   "Night of the Clams"
+  ]
+ },
+ {
+  "id": 187,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What is \"wassail\"?",
+  "answer": "A hot spiced cider or ale",
+  "wrong": [
+   "A carol dance",
+   "A Yule log",
+   "A cookie"
+  ]
+ },
+ {
+  "id": 188,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "Who wrote \"A Christmas Carol\"?",
+  "answer": "Charles Dickens",
+  "wrong": [
+   "Mark Twain",
+   "Jane Austen",
+   "Lewis Carroll"
+  ]
+ },
+ {
+  "id": 189,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "The famous Christmas Truce of 1914 happened during which war?",
+  "answer": "World War I",
+  "wrong": [
+   "World War II",
+   "The Civil War",
+   "The Korean War"
+  ]
+ },
+ {
+  "id": 190,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "Which drink company's 1930s ads helped shape the modern look of Santa?",
+  "answer": "Coca-Cola",
+  "wrong": [
+   "Pepsi",
+   "Dr Pepper",
+   "Hershey's"
+  ]
+ },
+ {
+  "id": 191,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "Rudolph was created in 1939 for which department store's booklet?",
+  "answer": "Montgomery Ward",
+  "wrong": [
+   "Macy's",
+   "Sears",
+   "JCPenney"
+  ]
+ },
+ {
+  "id": 192,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "Which famous New York tree is lit every year in a big ceremony?",
+  "answer": "The Rockefeller Center tree",
+  "wrong": [
+   "The Times Square tree",
+   "The Central Park tree",
+   "The Empire State tree"
+  ]
+ },
+ {
+  "id": 193,
+  "difficulty": "medium",
+  "category": "History",
+  "q": "Who had the first big hit recording \"Rudolph the Red-Nosed Reindeer\" in 1949?",
+  "answer": "Gene Autry",
+  "wrong": [
+   "Bing Crosby",
+   "Burl Ives",
+   "Perry Como"
+  ]
+ },
+ {
+  "id": 194,
+  "difficulty": "medium",
+  "category": "Nature & Science",
+  "q": "What color are holly berries?",
+  "answer": "Red",
+  "wrong": [
+   "Blue",
+   "White",
+   "Yellow"
+  ]
+ },
+ {
+  "id": 195,
+  "difficulty": "medium",
+  "category": "Nature & Science",
+  "q": "How does mistletoe grow?",
+  "answer": "On the branches of other trees",
+  "wrong": [
+   "Underwater",
+   "In deserts",
+   "In caves"
+  ]
+ },
+ {
+  "id": 196,
+  "difficulty": "medium",
+  "category": "Nature & Science",
+  "q": "How many points or sides does a snowflake usually have?",
+  "answer": "Six",
+  "wrong": [
+   "Four",
+   "Five",
+   "Eight"
+  ]
+ },
+ {
+  "id": 197,
+  "difficulty": "medium",
+  "category": "Nature & Science",
+  "q": "What is the winter solstice in the Northern Hemisphere?",
+  "answer": "The shortest day of the year",
+  "wrong": [
+   "The longest day of the year",
+   "The first snowfall",
+   "The coldest night"
+  ]
+ },
+ {
+  "id": 198,
+  "difficulty": "medium",
+  "category": "Nature & Science",
+  "q": "What are reindeer called in North America?",
+  "answer": "Caribou",
+  "wrong": [
+   "Elk",
+   "Moose",
+   "Antelope"
+  ]
+ },
+ {
+  "id": 199,
+  "difficulty": "medium",
+  "category": "Words & Language",
+  "q": "What does the \"X\" in \"Xmas\" come from?",
+  "answer": "The Greek letter chi, for Christ",
+  "wrong": [
+   "The Roman numeral 10",
+   "A kiss",
+   "A spelling mistake"
+  ]
+ },
+ {
+  "id": 200,
+  "difficulty": "medium",
+  "category": "Words & Language",
+  "q": "What does the French word \"Noël\" mean?",
+  "answer": "Christmas",
+  "wrong": [
+   "Snow",
+   "Star",
+   "Gift"
+  ]
+ },
+ {
+  "id": 201,
+  "difficulty": "medium",
+  "category": "Words & Language",
+  "q": "What is the season of the four weeks before Christmas called?",
+  "answer": "Advent",
+  "wrong": [
+   "Lent",
+   "Epiphany",
+   "Solstice"
+  ]
+ },
+ {
+  "id": 202,
+  "difficulty": "medium",
+  "category": "Words & Language",
+  "q": "What is \"Yule\"?",
+  "answer": "An old midwinter festival",
+  "wrong": [
+   "A type of reindeer",
+   "A candle",
+   "A Christmas cookie"
+  ]
+ },
+ {
+  "id": 203,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "What is the name of the town in \"It's a Wonderful Life\"?",
+  "answer": "Bedford Falls",
+  "wrong": [
+   "Pottersville",
+   "Whoville",
+   "Stars Hollow"
+  ]
+ },
+ {
+  "id": 204,
+  "difficulty": "medium",
+  "category": "Christmas TV",
+  "q": "In \"Friends,\" what costume does Ross wear to teach Ben about Hanukkah?",
+  "answer": "The Holiday Armadillo",
+  "wrong": [
+   "Santa Claus",
+   "Superman",
+   "A dreidel"
+  ]
+ },
+ {
+  "id": 205,
+  "difficulty": "medium",
+  "category": "Christmas TV",
+  "q": "Which TV special features the song \"Christmas Time Is Here\"?",
+  "answer": "A Charlie Brown Christmas",
+  "wrong": [
+   "Frosty the Snowman",
+   "The Year Without a Santa Claus",
+   "Rudolph"
+  ]
+ },
+ {
+  "id": 206,
+  "difficulty": "medium",
+  "category": "Christmas TV",
+  "q": "In \"The Year Without a Santa Claus,\" which feuding brothers control the weather?",
+  "answer": "Heat Miser and Snow Miser",
+  "wrong": [
+   "Hot Mike and Cold Mike",
+   "Fire Man and Ice Man",
+   "Sunny and Snowy"
+  ]
+ },
+ {
+  "id": 207,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" which is NOT one of the four main elf food groups?",
+  "answer": "Gingerbread",
+  "wrong": [
+   "Candy canes",
+   "Candy corns",
+   "Syrup"
+  ]
+ },
+ {
+  "id": 208,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" what does Buddy pour on his spaghetti?",
+  "answer": "Maple syrup",
+  "wrong": [
+   "Ketchup",
+   "Gravy",
+   "Hot sauce"
+  ]
+ },
+ {
+  "id": 209,
+  "difficulty": "medium",
+  "category": "Santa Lore",
+  "q": "In which month does Saint Nicholas Day fall?",
+  "answer": "December",
+  "wrong": [
+   "November",
+   "January",
+   "October"
+  ]
+ },
+ {
+  "id": 210,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "In \"Up on the Housetop,\" who pause on the housetop?",
+  "answer": "The reindeer",
+  "wrong": [
+   "The snowmen",
+   "The angels",
+   "The elves"
+  ]
+ },
+ {
+  "id": 211,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Which song says \"He sees you when you're sleeping\"?",
+  "answer": "Santa Claus Is Comin' to Town",
+  "wrong": [
+   "Jingle Bells",
+   "Here Comes Santa Claus",
+   "Up on the Housetop"
+  ]
+ },
+ {
+  "id": 212,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "\"Santa Tell Me\" (2014) is a hit by which singer?",
+  "answer": "Ariana Grande",
+  "wrong": [
+   "Taylor Swift",
+   "Kelly Clarkson",
+   "Selena Gomez"
+  ]
+ },
+ {
+  "id": 213,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Who released the Christmas song \"Mistletoe\" in 2011?",
+  "answer": "Justin Bieber",
+  "wrong": [
+   "Shawn Mendes",
+   "Ed Sheeran",
+   "Bruno Mars"
+  ]
+ },
+ {
+  "id": 214,
+  "difficulty": "medium",
+  "category": "Christmas Songs",
+  "q": "Which crooner's 2011 album \"Christmas\" is a modern holiday favorite?",
+  "answer": "Michael Bublé",
+  "wrong": [
+   "Josh Groban",
+   "John Legend",
+   "Harry Styles"
+  ]
+ },
+ {
+  "id": 215,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "What is \"glühwein\"?",
+  "answer": "Hot mulled wine",
+  "wrong": [
+   "Spiced beer",
+   "Hot cider",
+   "Coffee punch"
+  ]
+ },
+ {
+  "id": 216,
+  "difficulty": "medium",
+  "category": "Christmas Food",
+  "q": "Which country is famous for a Christmas cookie called \"pepparkakor\" (thin gingersnaps)?",
+  "answer": "Sweden",
+  "wrong": [
+   "Italy",
+   "Mexico",
+   "Greece"
+  ]
+ },
+ {
+  "id": 217,
+  "difficulty": "medium",
+  "category": "Traditions",
+  "q": "What is the name of Sweden's December 13 festival of lights?",
+  "answer": "St. Lucia's Day",
+  "wrong": [
+   "Midsummer",
+   "Walpurgis Night",
+   "Advent Sunday"
+  ]
+ },
+ {
+  "id": 218,
+  "difficulty": "medium",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone,\" which neighbor does everyone think is a scary murderer?",
+  "answer": "Old Man Marley",
+  "wrong": [
+   "Mr. Duncan",
+   "Mr. Hector",
+   "Old Man Jenkins"
+  ]
+ },
+ {
+  "id": 219,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Home Alone 2,\" which hotel does Kevin check into?",
+  "answer": "The Plaza Hotel",
+  "wrong": [
+   "The Waldorf Astoria",
+   "The Ritz",
+   "The Four Seasons"
+  ]
+ },
+ {
+  "id": 220,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Which future celebrity gives Kevin directions in the hotel lobby in \"Home Alone 2\"?",
+  "answer": "Donald Trump",
+  "wrong": [
+   "Bill Clinton",
+   "Michael Jordan",
+   "Bill Gates"
+  ]
+ },
+ {
+  "id": 221,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Christmas Vacation,\" how many imported twinkle lights does Clark put on the house?",
+  "answer": "25,000",
+  "wrong": [
+   "10,000",
+   "100,000",
+   "5,000"
+  ]
+ },
+ {
+  "id": 222,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Christmas Vacation,\" what is the name of Clark's boss?",
+  "answer": "Frank Shirley",
+  "wrong": [
+   "Mr. Waldo",
+   "Mr. Hardin",
+   "Todd Chester"
+  ]
+ },
+ {
+  "id": 223,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"A Christmas Story,\" what does Ralphie's decoder ring message say?",
+  "answer": "Be sure to drink your Ovaltine",
+  "wrong": [
+   "Merry Christmas",
+   "Eat your vegetables",
+   "You're a winner"
+  ]
+ },
+ {
+  "id": 224,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Where does Ralphie's family eat Christmas dinner after the dogs steal the turkey?",
+  "answer": "A Chinese restaurant",
+  "wrong": [
+   "A diner",
+   "A pizza place",
+   "A steakhouse"
+  ]
+ },
+ {
+  "id": 225,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "\"A Christmas Story\" is set in the fictional town of Hohman in which state?",
+  "answer": "Indiana",
+  "wrong": [
+   "Ohio",
+   "Illinois",
+   "Michigan"
+  ]
+ },
+ {
+  "id": 226,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Elf,\" who says goodbye to Buddy as he leaves the North Pole?",
+  "answer": "Mr. Narwhal",
+  "wrong": [
+   "Nelly the Seal",
+   "Norbert the Polar Bear",
+   "Ned the Puffin"
+  ]
+ },
+ {
+  "id": 227,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays Papa Elf in \"Elf\"?",
+  "answer": "Bob Newhart",
+  "wrong": [
+   "Ed Asner",
+   "Peter Dinklage",
+   "James Caan"
+  ]
+ },
+ {
+  "id": 228,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays the angry children's author Miles Finch in \"Elf\"?",
+  "answer": "Peter Dinklage",
+  "wrong": [
+   "Danny DeVito",
+   "Warwick Davis",
+   "Verne Troyer"
+  ]
+ },
+ {
+  "id": 229,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays George Bailey in \"It's a Wonderful Life\"?",
+  "answer": "James Stewart",
+  "wrong": [
+   "Cary Grant",
+   "Gary Cooper",
+   "Henry Fonda"
+  ]
+ },
+ {
+  "id": 230,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of the greedy banker in \"It's a Wonderful Life\"?",
+  "answer": "Mr. Potter",
+  "wrong": [
+   "Mr. Gower",
+   "Uncle Billy",
+   "Mr. Martini"
+  ]
+ },
+ {
+  "id": 231,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of John McClane's wife in \"Die Hard\"?",
+  "answer": "Holly",
+  "wrong": [
+   "Ivy",
+   "Noel",
+   "Carol"
+  ]
+ },
+ {
+  "id": 232,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Die Hard,\" what does McClane write on the sweatshirt?",
+  "answer": "Now I have a machine gun. Ho-ho-ho.",
+  "wrong": [
+   "Merry Christmas, Hans",
+   "Yippee-ki-yay",
+   "Let it snow"
+  ]
+ },
+ {
+  "id": 233,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of Scott Calvin's son in \"The Santa Clause\"?",
+  "answer": "Charlie",
+  "wrong": [
+   "Kevin",
+   "Bernard",
+   "Neal"
+  ]
+ },
+ {
+  "id": 234,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of the head elf in \"The Santa Clause\"?",
+  "answer": "Bernard",
+  "wrong": [
+   "Judy",
+   "Curtis",
+   "Buddy"
+  ]
+ },
+ {
+  "id": 235,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"The Polar Express,\" who can hear the sleigh bell ring?",
+  "answer": "Only people who believe",
+  "wrong": [
+   "Only children",
+   "Only elves",
+   "Everyone"
+  ]
+ },
+ {
+  "id": 236,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who are Oogie Boogie's three trick-or-treating helpers?",
+  "answer": "Lock, Shock and Barrel",
+  "wrong": [
+   "Huey, Dewey and Louie",
+   "Larry, Moe and Curly",
+   "Ed, Edd and Eddy"
+  ]
+ },
+ {
+  "id": 237,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the mayor's name in \"The Grinch\" (2000)?",
+  "answer": "Augustus MayWho",
+  "wrong": [
+   "Mayor McWho",
+   "Ned Whoville",
+   "Lou Lou Who"
+  ]
+ },
+ {
+  "id": 238,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Love Actually,\" which aging rock star records \"Christmas Is All Around\"?",
+  "answer": "Billy Mack",
+  "wrong": [
+   "Mick Mack",
+   "Johnny Rock",
+   "Danny Vox"
+  ]
+ },
+ {
+  "id": 239,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Gremlins,\" which of these is NOT one of the three rules?",
+  "answer": "Never let them sing",
+  "wrong": [
+   "Never get them wet",
+   "Never feed them after midnight",
+   "Keep them away from bright light"
+  ]
+ },
+ {
+  "id": 240,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays Frank Cross in \"Scrooged\"?",
+  "answer": "Bill Murray",
+  "wrong": [
+   "Chevy Chase",
+   "Steve Martin",
+   "Dan Aykroyd"
+  ]
+ },
+ {
+  "id": 241,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Which two actors swap lives in \"Trading Places\"?",
+  "answer": "Dan Aykroyd and Eddie Murphy",
+  "wrong": [
+   "Steve Martin and John Candy",
+   "Chevy Chase and Bill Murray",
+   "Tom Hanks and John Candy"
+  ]
+ },
+ {
+  "id": 242,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of Turbo-Man's sidekick in \"Jingle All the Way\"?",
+  "answer": "Booster",
+  "wrong": [
+   "Dementor",
+   "Rocket",
+   "Turbo-Kid"
+  ]
+ },
+ {
+  "id": 243,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of Jack Skellington's love in \"The Nightmare Before Christmas\"?",
+  "answer": "Sally",
+  "wrong": [
+   "Shock",
+   "Jill",
+   "Clara"
+  ]
+ },
+ {
+  "id": 244,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"Frosty the Snowman\" (1969), who is the greedy magician?",
+  "answer": "Professor Hinkle",
+  "wrong": [
+   "Professor Hocus",
+   "Mr. Pocus",
+   "Dr. Magico"
+  ]
+ },
+ {
+  "id": 245,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"A Charlie Brown Christmas,\" who explains what Christmas is all about?",
+  "answer": "Linus",
+  "wrong": [
+   "Lucy",
+   "Schroeder",
+   "Sally"
+  ]
+ },
+ {
+  "id": 246,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays Kris Kringle in the 1994 \"Miracle on 34th Street\"?",
+  "answer": "Richard Attenborough",
+  "wrong": [
+   "Edmund Gwenn",
+   "Ed Asner",
+   "Michael Caine"
+  ]
+ },
+ {
+  "id": 247,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "In \"White Christmas\" (1954), the struggling inn is in which state?",
+  "answer": "Vermont",
+  "wrong": [
+   "Maine",
+   "New Hampshire",
+   "Colorado"
+  ]
+ },
+ {
+  "id": 248,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Which 1942 movie first introduced the song \"White Christmas\"?",
+  "answer": "Holiday Inn",
+  "wrong": [
+   "White Christmas",
+   "Going My Way",
+   "Meet Me in St. Louis"
+  ]
+ },
+ {
+  "id": 249,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "\"Have Yourself a Merry Little Christmas\" debuted in which 1944 film?",
+  "answer": "Meet Me in St. Louis",
+  "wrong": [
+   "Holiday Inn",
+   "The Wizard of Oz",
+   "Christmas in Connecticut"
+  ]
+ },
+ {
+  "id": 250,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays Scrooge in \"The Muppet Christmas Carol\"?",
+  "answer": "Michael Caine",
+  "wrong": [
+   "Patrick Stewart",
+   "Jim Carrey",
+   "Albert Finney"
+  ]
+ },
+ {
+  "id": 251,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "What is the name of the Sámi girl who befriends Jesper in \"Klaus\"?",
+  "answer": "Margu",
+  "wrong": [
+   "Alva",
+   "Ingrid",
+   "Elsa"
+  ]
+ },
+ {
+  "id": 252,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "What gift is given on the eighth day of Christmas?",
+  "answer": "Eight maids a-milking",
+  "wrong": [
+   "Eight swans a-swimming",
+   "Eight ladies dancing",
+   "Eight pipers piping"
+  ]
+ },
+ {
+  "id": 253,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "What gift is given on the seventh day of Christmas?",
+  "answer": "Seven swans a-swimming",
+  "wrong": [
+   "Seven geese a-laying",
+   "Seven maids a-milking",
+   "Seven lords a-leaping"
+  ]
+ },
+ {
+  "id": 254,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who wrote the song \"Rudolph the Red-Nosed Reindeer\"?",
+  "answer": "Johnny Marks",
+  "wrong": [
+   "Irving Berlin",
+   "Gene Autry",
+   "Clement Moore"
+  ]
+ },
+ {
+  "id": 255,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "\"Mele Kalikimaka\" is a Christmas greeting from where?",
+  "answer": "Hawaii",
+  "wrong": [
+   "Samoa",
+   "The Philippines",
+   "Fiji"
+  ]
+ },
+ {
+  "id": 256,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Which carol is about a king who looked out \"on the Feast of Stephen\"?",
+  "answer": "Good King Wenceslas",
+  "wrong": [
+   "We Three Kings",
+   "God Rest Ye Merry Gentlemen",
+   "The First Noel"
+  ]
+ },
+ {
+  "id": 257,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "The Feast of Stephen falls on which date?",
+  "answer": "December 26",
+  "wrong": [
+   "December 24",
+   "January 6",
+   "December 28"
+  ]
+ },
+ {
+  "id": 258,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "\"Carol of the Bells\" is based on a folk chant from which country?",
+  "answer": "Ukraine",
+  "wrong": [
+   "Russia",
+   "Poland",
+   "Hungary"
+  ]
+ },
+ {
+  "id": 259,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "\"O Holy Night\" was first written as a poem in which language?",
+  "answer": "French",
+  "wrong": [
+   "German",
+   "Latin",
+   "Italian"
+  ]
+ },
+ {
+  "id": 260,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Which song is often called the best-selling single of all time?",
+  "answer": "White Christmas",
+  "wrong": [
+   "All I Want for Christmas Is You",
+   "Jingle Bell Rock",
+   "Last Christmas"
+  ]
+ },
+ {
+  "id": 261,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who composed the orchestral favorite \"Sleigh Ride\"?",
+  "answer": "Leroy Anderson",
+  "wrong": [
+   "John Williams",
+   "Irving Berlin",
+   "Johnny Mathis"
+  ]
+ },
+ {
+  "id": 262,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "\"Later on, we'll conspire, as we dream by the fire\" is from which song?",
+  "answer": "Winter Wonderland",
+  "wrong": [
+   "Let It Snow",
+   "Sleigh Ride",
+   "Jingle Bell Rock"
+  ]
+ },
+ {
+  "id": 263,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who sings with The Pogues on \"Fairytale of New York\"?",
+  "answer": "Kirsty MacColl",
+  "wrong": [
+   "Sinéad O'Connor",
+   "Dolores O'Riordan",
+   "Enya"
+  ]
+ },
+ {
+  "id": 264,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who recorded \"Christmas (Baby Please Come Home)\" in 1963?",
+  "answer": "Darlene Love",
+  "wrong": [
+   "Ronnie Spector",
+   "Diana Ross",
+   "Aretha Franklin"
+  ]
+ },
+ {
+  "id": 265,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who originally recorded \"Run Rudolph Run\" in 1958?",
+  "answer": "Chuck Berry",
+  "wrong": [
+   "Elvis Presley",
+   "Little Richard",
+   "Bo Diddley"
+  ]
+ },
+ {
+  "id": 266,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Who wrote \"White Christmas\"?",
+  "answer": "Irving Berlin",
+  "wrong": [
+   "Cole Porter",
+   "George Gershwin",
+   "Johnny Mercer"
+  ]
+ },
+ {
+  "id": 267,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "\"Jingle Bells\" was originally titled what?",
+  "answer": "The One Horse Open Sleigh",
+  "wrong": [
+   "Sleigh Ride",
+   "Bells of Winter",
+   "Dashing Through the Snow"
+  ]
+ },
+ {
+  "id": 268,
+  "difficulty": "hard",
+  "category": "Christmas Songs",
+  "q": "Which group recorded \"Little Saint Nick\" in 1963?",
+  "answer": "The Beach Boys",
+  "wrong": [
+   "The Beatles",
+   "The Monkees",
+   "The Ronettes"
+  ]
+ },
+ {
+  "id": 269,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "In the famous poem, what does St. Nick do before rising up the chimney?",
+  "answer": "Lays his finger aside of his nose",
+  "wrong": [
+   "Tips his hat",
+   "Whistles twice",
+   "Rings a bell"
+  ]
+ },
+ {
+  "id": 270,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "Which two reindeer were originally named \"Dunder and Blixem\"?",
+  "answer": "Donner and Blitzen",
+  "wrong": [
+   "Dasher and Dancer",
+   "Comet and Cupid",
+   "Prancer and Vixen"
+  ]
+ },
+ {
+  "id": 271,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "What is the Dutch gift-bringer that inspired Santa Claus?",
+  "answer": "Sinterklaas",
+  "wrong": [
+   "Kris Kringle",
+   "Père Noël",
+   "Ded Moroz"
+  ]
+ },
+ {
+  "id": 272,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "Russia's Ded Moroz travels with his granddaughter. What is her name?",
+  "answer": "Snegurochka",
+  "wrong": [
+   "Katyusha",
+   "Natasha",
+   "Masha"
+  ]
+ },
+ {
+  "id": 273,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "The name \"Kris Kringle\" comes from which German word?",
+  "answer": "Christkindl (Christ Child)",
+  "wrong": [
+   "Kringel (pretzel)",
+   "Kriegel (warrior)",
+   "Krone (crown)"
+  ]
+ },
+ {
+  "id": 274,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "What is Santa called in France?",
+  "answer": "Père Noël",
+  "wrong": [
+   "Papa Natale",
+   "Papai Noel",
+   "Julenisse"
+  ]
+ },
+ {
+  "id": 275,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "What is Santa called in Brazil?",
+  "answer": "Papai Noel",
+  "wrong": [
+   "Père Noël",
+   "Babbo Natale",
+   "Joulupukki"
+  ]
+ },
+ {
+  "id": 276,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "What is Santa called in Italy?",
+  "answer": "Babbo Natale",
+  "wrong": [
+   "Papa Noel",
+   "Padre Natale",
+   "Signor Natale"
+  ]
+ },
+ {
+  "id": 277,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "Which cartoonist's drawings in Harper's Weekly shaped Santa's look in the 1860s?",
+  "answer": "Thomas Nast",
+  "wrong": [
+   "Norman Rockwell",
+   "Haddon Sundblom",
+   "N.C. Wyeth"
+  ]
+ },
+ {
+  "id": 278,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "What is Santa's famous Canadian postal code?",
+  "answer": "H0H 0H0",
+  "wrong": [
+   "N0R 7H1",
+   "S4N 7A2",
+   "X0X 0X0"
+  ]
+ },
+ {
+  "id": 279,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "The town of Santa Claus, famous for answering kids' letters, is in which state?",
+  "answer": "Indiana",
+  "wrong": [
+   "Alaska",
+   "Idaho",
+   "Vermont"
+  ]
+ },
+ {
+  "id": 280,
+  "difficulty": "hard",
+  "category": "Santa Lore",
+  "q": "The town of North Pole, near Fairbanks, is in which state?",
+  "answer": "Alaska",
+  "wrong": [
+   "Idaho",
+   "Maine",
+   "Montana"
+  ]
+ },
+ {
+  "id": 281,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "What is Iceland's giant Christmas cat said to do?",
+  "answer": "Eat people who didn't get new clothes",
+  "wrong": [
+   "Bring presents",
+   "Guard the Yule Lads",
+   "Steal cookies"
+  ]
+ },
+ {
+  "id": 282,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "In Catalonia, what smiling log \"poops\" out presents when kids hit it?",
+  "answer": "Caga Tió",
+  "wrong": [
+   "Yule Goat",
+   "Befana Log",
+   "Olentzero"
+  ]
+ },
+ {
+  "id": 283,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "Which straw animal is a classic Swedish Christmas decoration, with a giant one in Gävle?",
+  "answer": "A goat",
+  "wrong": [
+   "A pig",
+   "A horse",
+   "A reindeer"
+  ]
+ },
+ {
+  "id": 284,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "What is the star-shaped Christmas lantern of the Philippines called?",
+  "answer": "Parol",
+  "wrong": [
+   "Piñata",
+   "Farol",
+   "Lumina"
+  ]
+ },
+ {
+  "id": 285,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "What are the nine dawn masses before Christmas in the Philippines called?",
+  "answer": "Simbang Gabi",
+  "wrong": [
+   "Noche Buena",
+   "Las Posadas",
+   "Misa Lunar"
+  ]
+ },
+ {
+  "id": 286,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "Traditionally, how many dishes are served at a Polish Christmas Eve dinner?",
+  "answer": "12",
+  "wrong": [
+   "7",
+   "5",
+   "24"
+  ]
+ },
+ {
+  "id": 287,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "In Poland, an extra place is set at Christmas Eve dinner for whom?",
+  "answer": "An unexpected guest",
+  "wrong": [
+   "Santa",
+   "The family pet",
+   "The oldest grandparent"
+  ]
+ },
+ {
+  "id": 288,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "In Caracas, Venezuela, how do many people travel to early Christmas mass?",
+  "answer": "On roller skates",
+  "wrong": [
+   "On horseback",
+   "By boat",
+   "On stilts"
+  ]
+ },
+ {
+  "id": 289,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "In Spanish-speaking countries, what is \"Nochebuena\"?",
+  "answer": "Christmas Eve",
+  "wrong": [
+   "Boxing Day",
+   "New Year's Eve",
+   "Epiphany"
+  ]
+ },
+ {
+  "id": 290,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "Ethiopian Christmas, called Genna, is celebrated on which date?",
+  "answer": "January 7",
+  "wrong": [
+   "December 25",
+   "January 6",
+   "December 31"
+  ]
+ },
+ {
+  "id": 291,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "Children put out shoes for Saint Nicholas on which date?",
+  "answer": "December 6",
+  "wrong": [
+   "December 13",
+   "December 21",
+   "January 1"
+  ]
+ },
+ {
+  "id": 292,
+  "difficulty": "hard",
+  "category": "Traditions",
+  "q": "What color are most Advent wreath candles in many churches?",
+  "answer": "Purple",
+  "wrong": [
+   "Gold",
+   "Green",
+   "Black"
+  ]
+ },
+ {
+  "id": 293,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What is \"bacalhau,\" the star of a Portuguese Christmas Eve dinner?",
+  "answer": "Salt cod",
+  "wrong": [
+   "Roast pork",
+   "Octopus",
+   "Lamb stew"
+  ]
+ },
+ {
+  "id": 294,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What are tamales usually wrapped in before steaming?",
+  "answer": "Corn husks",
+  "wrong": [
+   "Paper",
+   "Grape leaves",
+   "Cabbage"
+  ]
+ },
+ {
+  "id": 295,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "Which jelly-like fish dish soaked in lye is a Norwegian Christmas tradition?",
+  "answer": "Lutefisk",
+  "wrong": [
+   "Surströmming",
+   "Gravlax",
+   "Kippers"
+  ]
+ },
+ {
+  "id": 296,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What is the soft German gingerbread famously made in Nuremberg?",
+  "answer": "Lebkuchen",
+  "wrong": [
+   "Strudel",
+   "Brezel",
+   "Kuchenbrot"
+  ]
+ },
+ {
+  "id": 297,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What is the Danish Christmas rice pudding with a hidden almond?",
+  "answer": "Risalamande",
+  "wrong": [
+   "Riz au lait",
+   "Arroz con leche",
+   "Kheer"
+  ]
+ },
+ {
+  "id": 298,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What is the centerpiece of a traditional Puerto Rican Christmas feast?",
+  "answer": "Lechón (roast pig)",
+  "wrong": [
+   "Turkey",
+   "Lobster",
+   "Duck"
+  ]
+ },
+ {
+  "id": 299,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What do Swedes call their big Christmas buffet?",
+  "answer": "Julbord",
+  "wrong": [
+   "Fika",
+   "Lagom",
+   "Hygge"
+  ]
+ },
+ {
+  "id": 300,
+  "difficulty": "hard",
+  "category": "Christmas Food",
+  "q": "What was \"figgy pudding\" an old name for?",
+  "answer": "Christmas pudding",
+  "wrong": [
+   "Fig jam",
+   "Fig cookies",
+   "Bread rolls"
+  ]
+ },
+ {
+  "id": 301,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "In which century is December 25 first recorded as Christmas in Rome?",
+  "answer": "4th century",
+  "wrong": [
+   "1st century",
+   "8th century",
+   "12th century"
+  ]
+ },
+ {
+  "id": 302,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "In the 1640s and 1650s, Christmas was banned in England under which leader's Puritan government?",
+  "answer": "Oliver Cromwell",
+  "wrong": [
+   "Henry VIII",
+   "Elizabeth I",
+   "Charles II"
+  ]
+ },
+ {
+  "id": 303,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "Which American colony banned Christmas celebrations from 1659 to 1681?",
+  "answer": "Massachusetts Bay",
+  "wrong": [
+   "Virginia",
+   "New York",
+   "Pennsylvania"
+  ]
+ },
+ {
+  "id": 304,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "In which year did Christmas become a US federal holiday?",
+  "answer": "1870",
+  "wrong": [
+   "1776",
+   "1901",
+   "1836"
+  ]
+ },
+ {
+  "id": 305,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "The 1897 \"Yes, Virginia, there is a Santa Claus\" editorial ran in which paper?",
+  "answer": "The New York Sun",
+  "wrong": [
+   "The New York Times",
+   "The Washington Post",
+   "The Chicago Tribune"
+  ]
+ },
+ {
+  "id": 306,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "\"A Christmas Carol\" was first published in which year?",
+  "answer": "1843",
+  "wrong": [
+   "1812",
+   "1865",
+   "1901"
+  ]
+ },
+ {
+  "id": 307,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "The first commercial Christmas card was printed in England in which year?",
+  "answer": "1843",
+  "wrong": [
+   "1776",
+   "1901",
+   "1812"
+  ]
+ },
+ {
+  "id": 308,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "Which US president had the first electric lights on the White House tree, in 1895?",
+  "answer": "Grover Cleveland",
+  "wrong": [
+   "Abraham Lincoln",
+   "Theodore Roosevelt",
+   "Calvin Coolidge"
+  ]
+ },
+ {
+  "id": 309,
+  "difficulty": "hard",
+  "category": "History",
+  "q": "Who created the character Rudolph the Red-Nosed Reindeer?",
+  "answer": "Robert L. May",
+  "wrong": [
+   "Johnny Marks",
+   "Gene Autry",
+   "Walt Disney"
+  ]
+ },
+ {
+  "id": 310,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "What do reindeer mostly eat in winter, digging through snow?",
+  "answer": "Lichen",
+  "wrong": [
+   "Pine needles",
+   "Fish",
+   "Berries"
+  ]
+ },
+ {
+  "id": 311,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "How fast can reindeer run at top speed?",
+  "answer": "About 50 mph",
+  "wrong": [
+   "About 10 mph",
+   "About 100 mph",
+   "About 5 mph"
+  ]
+ },
+ {
+  "id": 312,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "How do reindeer eyes change in winter to see in the dark?",
+  "answer": "They turn from gold to blue",
+  "wrong": [
+   "They glow red",
+   "They grow larger",
+   "They turn green"
+  ]
+ },
+ {
+  "id": 313,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "What makes the clicking sound reindeer make when walking?",
+  "answer": "Tendons in their knees",
+  "wrong": [
+   "Their antlers",
+   "Their teeth",
+   "Their tails"
+  ]
+ },
+ {
+  "id": 314,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "The red \"petals\" of a poinsettia are actually what?",
+  "answer": "Leaves",
+  "wrong": [
+   "Flowers",
+   "Seeds",
+   "Stems"
+  ]
+ },
+ {
+  "id": 315,
+  "difficulty": "hard",
+  "category": "Nature & Science",
+  "q": "Which reindeer usually keep their antlers through Christmas?",
+  "answer": "Females",
+  "wrong": [
+   "Males",
+   "Neither",
+   "Only calves"
+  ]
+ },
+ {
+  "id": 316,
+  "difficulty": "hard",
+  "category": "Words & Language",
+  "q": "\"Wassail\" comes from an old phrase meaning what?",
+  "answer": "Be in good health",
+  "wrong": [
+   "Drink up",
+   "Merry Christmas",
+   "Warm the fire"
+  ]
+ },
+ {
+  "id": 317,
+  "difficulty": "hard",
+  "category": "Words & Language",
+  "q": "What does \"Mele Kalikimaka\" mean?",
+  "answer": "Merry Christmas",
+  "wrong": [
+   "Happy New Year",
+   "Aloha Santa",
+   "Peace on Earth"
+  ]
+ },
+ {
+  "id": 318,
+  "difficulty": "hard",
+  "category": "Christmas TV",
+  "q": "In \"Seinfeld,\" which holiday did Frank Costanza invent?",
+  "answer": "Festivus",
+  "wrong": [
+   "Chrismukkah",
+   "Winterfest",
+   "Kwanzukah"
+  ]
+ },
+ {
+  "id": 319,
+  "difficulty": "hard",
+  "category": "Christmas TV",
+  "q": "What does Festivus use instead of a tree?",
+  "answer": "An aluminum pole",
+  "wrong": [
+   "A cactus",
+   "A broom",
+   "A ladder"
+  ]
+ },
+ {
+  "id": 320,
+  "difficulty": "hard",
+  "category": "Christmas TV",
+  "q": "In \"The O.C.,\" which holiday mash-up does Seth Cohen create?",
+  "answer": "Chrismukkah",
+  "wrong": [
+   "Festivus",
+   "Hanukmas",
+   "Yulemas"
+  ]
+ },
+ {
+  "id": 321,
+  "difficulty": "hard",
+  "category": "Christmas TV",
+  "q": "In \"The Office\" episode \"Christmas Party,\" Michael turns Secret Santa into what?",
+  "answer": "A Yankee Swap",
+  "wrong": [
+   "A raffle",
+   "A gift auction",
+   "A bake-off"
+  ]
+ },
+ {
+  "id": 322,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who directed \"Elf\"?",
+  "answer": "Jon Favreau",
+  "wrong": [
+   "Chris Columbus",
+   "Ivan Reitman",
+   "Adam McKay"
+  ]
+ },
+ {
+  "id": 323,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who directed \"Home Alone\"?",
+  "answer": "Chris Columbus",
+  "wrong": [
+   "John Hughes",
+   "Ron Howard",
+   "Joe Dante"
+  ]
+ },
+ {
+  "id": 324,
+  "difficulty": "hard",
+  "category": "Christmas Movies",
+  "q": "Who plays Santa in \"Elf\"?",
+  "answer": "Ed Asner",
+  "wrong": [
+   "Bob Newhart",
+   "James Caan",
+   "Tim Allen"
+  ]
+ },
+ {
+  "id": 325,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is the McCallisters' street address in \"Home Alone\"?",
+  "answer": "671 Lincoln Boulevard",
+  "wrong": [
+   "124 Conch Street",
+   "742 Evergreen Terrace",
+   "1640 Riverside Drive"
+  ]
+ },
+ {
+  "id": 326,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Which actor plays Marv in \"Home Alone\"?",
+  "answer": "Daniel Stern",
+  "wrong": [
+   "Joe Pesci",
+   "John Candy",
+   "Rick Moranis"
+  ]
+ },
+ {
+  "id": 327,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who plays the \"Polka King of the Midwest\" in \"Home Alone\"?",
+  "answer": "John Candy",
+  "wrong": [
+   "Chris Farley",
+   "Dan Aykroyd",
+   "John Belushi"
+  ]
+ },
+ {
+  "id": 328,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What are the names of the Griswolds' yuppie neighbors in \"Christmas Vacation\"?",
+  "answer": "Todd and Margo",
+  "wrong": [
+   "Ted and Mary",
+   "Tom and Molly",
+   "Tim and Marge"
+  ]
+ },
+ {
+  "id": 329,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is Cousin Eddie's dog called in \"Christmas Vacation\"?",
+  "answer": "Snots",
+  "wrong": [
+   "Mugsy",
+   "Rufus",
+   "Bubbles"
+  ]
+ },
+ {
+  "id": 330,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is the name of the yellow-eyed bully in \"A Christmas Story\"?",
+  "answer": "Scut Farkus",
+  "wrong": [
+   "Grover Dill",
+   "Flick",
+   "Schwartz"
+  ]
+ },
+ {
+  "id": 331,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "How does the Old Man in \"A Christmas Story\" read \"FRAGILE\" on the crate?",
+  "answer": "Fra-gee-lay",
+  "wrong": [
+   "Fra-jill-ee",
+   "Fridge-ill",
+   "Fra-ghee-lo"
+  ]
+ },
+ {
+  "id": 332,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who wrote the screenplay for \"Home Alone\"?",
+  "answer": "John Hughes",
+  "wrong": [
+   "Chris Columbus",
+   "Harold Ramis",
+   "Nora Ephron"
+  ]
+ },
+ {
+  "id": 333,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In the Pottersville nightmare of \"It's a Wonderful Life,\" what is Martini's bar renamed?",
+  "answer": "Nick's",
+  "wrong": [
+   "Potter's Pub",
+   "Joe's",
+   "Harry's"
+  ]
+ },
+ {
+  "id": 334,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who directed \"It's a Wonderful Life\"?",
+  "answer": "Frank Capra",
+  "wrong": [
+   "Billy Wilder",
+   "Alfred Hitchcock",
+   "John Ford"
+  ]
+ },
+ {
+  "id": 335,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Which floor is the Nakatomi Christmas party on in \"Die Hard\"?",
+  "answer": "30th",
+  "wrong": [
+   "40th",
+   "25th",
+   "50th"
+  ]
+ },
+ {
+  "id": 336,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who plays Hans Gruber in \"Die Hard\"?",
+  "answer": "Alan Rickman",
+  "wrong": [
+   "Jeremy Irons",
+   "Gary Oldman",
+   "Christopher Lee"
+  ]
+ },
+ {
+  "id": 337,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is the name of Charlie's psychiatrist stepdad in \"The Santa Clause\"?",
+  "answer": "Neal",
+  "wrong": [
+   "Bernard",
+   "Curtis",
+   "Doug"
+  ]
+ },
+ {
+  "id": 338,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In \"The Santa Clause 2,\" what must Scott find to keep being Santa?",
+  "answer": "A Mrs. Claus",
+  "wrong": [
+   "A new reindeer",
+   "A magic snow globe",
+   "A replacement elf"
+  ]
+ },
+ {
+  "id": 339,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "\"The Polar Express\" is based on a picture book by whom?",
+  "answer": "Chris Van Allsburg",
+  "wrong": [
+   "Dr. Seuss",
+   "Maurice Sendak",
+   "Eric Carle"
+  ]
+ },
+ {
+  "id": 340,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In Dr. Seuss's book, how old is Cindy-Lou Who?",
+  "answer": "No more than two",
+  "wrong": [
+   "Five",
+   "Seven",
+   "Ten"
+  ]
+ },
+ {
+  "id": 341,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In which year was \"How the Grinch Stole Christmas!\" first published?",
+  "answer": "1957",
+  "wrong": [
+   "1966",
+   "1940",
+   "1972"
+  ]
+ },
+ {
+  "id": 342,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who narrates the 1966 animated Grinch special?",
+  "answer": "Boris Karloff",
+  "wrong": [
+   "Vincent Price",
+   "Orson Welles",
+   "Burl Ives"
+  ]
+ },
+ {
+  "id": 343,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who sang \"You're a Mean One, Mr. Grinch\" in the 1966 special?",
+  "answer": "Thurl Ravenscroft",
+  "wrong": [
+   "Boris Karloff",
+   "Bing Crosby",
+   "Burl Ives"
+  ]
+ },
+ {
+  "id": 344,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In \"Gremlins,\" what is the name of the gremlin with the white mohawk?",
+  "answer": "Stripe",
+  "wrong": [
+   "Spike",
+   "Gizmo",
+   "Mohawk"
+  ]
+ },
+ {
+  "id": 345,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In \"Love Actually,\" which instrument does Sam learn to impress Joanna?",
+  "answer": "Drums",
+  "wrong": [
+   "Guitar",
+   "Piano",
+   "Saxophone"
+  ]
+ },
+ {
+  "id": 346,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "In \"The Holiday,\" Amanda swaps her LA home for a cottage in which English county?",
+  "answer": "Surrey",
+  "wrong": [
+   "Cornwall",
+   "Kent",
+   "Yorkshire"
+  ]
+ },
+ {
+  "id": 347,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Which young actress plays Susan in the 1947 \"Miracle on 34th Street\"?",
+  "answer": "Natalie Wood",
+  "wrong": [
+   "Shirley Temple",
+   "Judy Garland",
+   "Margaret O'Brien"
+  ]
+ },
+ {
+  "id": 348,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Edmund Gwenn won an Oscar for playing Kris Kringle in which year's film?",
+  "answer": "1947",
+  "wrong": [
+   "1954",
+   "1939",
+   "1962"
+  ]
+ },
+ {
+  "id": 349,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is the name of the prospector in \"Rudolph the Red-Nosed Reindeer\" (1964)?",
+  "answer": "Yukon Cornelius",
+  "wrong": [
+   "Klondike Kate",
+   "Gold Dust Gus",
+   "Silver Sam"
+  ]
+ },
+ {
+  "id": 350,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Which studio made the stop-motion \"Rudolph the Red-Nosed Reindeer\" (1964)?",
+  "answer": "Rankin/Bass",
+  "wrong": [
+   "Pixar",
+   "Aardman",
+   "Laika"
+  ]
+ },
+ {
+  "id": 351,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who directed the Oscar-nominated animated film \"Klaus\"?",
+  "answer": "Sergio Pablos",
+  "wrong": [
+   "Brad Bird",
+   "Lee Unkrich",
+   "Chris Buck"
+  ]
+ },
+ {
+  "id": 352,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "What is the name of Santa's high-tech sleigh in \"Arthur Christmas\"?",
+  "answer": "S-1",
+  "wrong": [
+   "Polaris",
+   "Sleighmaster",
+   "North Star"
+  ]
+ },
+ {
+  "id": 353,
+  "difficulty": "expert",
+  "category": "Christmas Movies",
+  "q": "Who directed \"The Nightmare Before Christmas\"?",
+  "answer": "Henry Selick",
+  "wrong": [
+   "Tim Burton",
+   "Wes Anderson",
+   "Danny Elfman"
+  ]
+ },
+ {
+  "id": 354,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "\"Colly birds\" in the original \"Twelve Days of Christmas\" means what?",
+  "answer": "Blackbirds",
+  "wrong": [
+   "Calling birds",
+   "Collie dogs",
+   "Doves"
+  ]
+ },
+ {
+  "id": 355,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "How many gifts are given in total across all twelve days of \"The Twelve Days of Christmas\"?",
+  "answer": "364",
+  "wrong": [
+   "78",
+   "144",
+   "300"
+  ]
+ },
+ {
+  "id": 356,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "\"Silent Night\" was first performed in 1818 in which country?",
+  "answer": "Austria",
+  "wrong": [
+   "Germany",
+   "Switzerland",
+   "France"
+  ]
+ },
+ {
+  "id": 357,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who wrote the lyrics of \"Silent Night\"?",
+  "answer": "Joseph Mohr",
+  "wrong": [
+   "Franz Gruber",
+   "Martin Luther",
+   "Isaac Watts"
+  ]
+ },
+ {
+  "id": 358,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Which instrument accompanied the very first performance of \"Silent Night\"?",
+  "answer": "Guitar",
+  "wrong": [
+   "Organ",
+   "Piano",
+   "Harp"
+  ]
+ },
+ {
+  "id": 359,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "In what year was \"Jingle Bells\" first published?",
+  "answer": "1857",
+  "wrong": [
+   "1823",
+   "1901",
+   "1776"
+  ]
+ },
+ {
+  "id": 360,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who wrote the words to \"Joy to the World\"?",
+  "answer": "Isaac Watts",
+  "wrong": [
+   "Charles Wesley",
+   "John Newton",
+   "Martin Luther"
+  ]
+ },
+ {
+  "id": 361,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who wrote the words to \"Hark! The Herald Angels Sing\"?",
+  "answer": "Charles Wesley",
+  "wrong": [
+   "Isaac Watts",
+   "John Newton",
+   "George Handel"
+  ]
+ },
+ {
+  "id": 362,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who wrote \"O Little Town of Bethlehem\"?",
+  "answer": "Phillips Brooks",
+  "wrong": [
+   "Isaac Watts",
+   "John Henry Hopkins Jr.",
+   "Charles Wesley"
+  ]
+ },
+ {
+  "id": 363,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who wrote \"We Three Kings of Orient Are\"?",
+  "answer": "John Henry Hopkins Jr.",
+  "wrong": [
+   "Phillips Brooks",
+   "James Lord Pierpont",
+   "Edmund Sears"
+  ]
+ },
+ {
+  "id": 364,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "In 1965, \"Jingle Bells\" became one of the first songs played where?",
+  "answer": "In space",
+  "wrong": [
+   "At the White House",
+   "At the North Pole",
+   "On the Moon"
+  ]
+ },
+ {
+  "id": 365,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Who composed the music for \"The Nutcracker\" ballet?",
+  "answer": "Pyotr Ilyich Tchaikovsky",
+  "wrong": [
+   "Sergei Prokofiev",
+   "Igor Stravinsky",
+   "Nikolai Rimsky-Korsakov"
+  ]
+ },
+ {
+  "id": 366,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Which tinkly instrument features in \"Dance of the Sugar Plum Fairy\"?",
+  "answer": "Celesta",
+  "wrong": [
+   "Harp",
+   "Banjo",
+   "Harpsichord"
+  ]
+ },
+ {
+  "id": 367,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "Which Handel oratorio, a Christmas favorite, contains the \"Hallelujah\" chorus?",
+  "answer": "Messiah",
+  "wrong": [
+   "Water Music",
+   "Judas Maccabaeus",
+   "Israel in Egypt"
+  ]
+ },
+ {
+  "id": 368,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "\"Do You Hear What I Hear?\" (1962) was written as a plea for peace during what?",
+  "answer": "The Cuban Missile Crisis",
+  "wrong": [
+   "World War II",
+   "The moon race",
+   "The Korean War"
+  ]
+ },
+ {
+  "id": 369,
+  "difficulty": "expert",
+  "category": "Christmas Songs",
+  "q": "What is the name of the girl who receives the nutcracker in many versions of the ballet?",
+  "answer": "Clara",
+  "wrong": [
+   "Odette",
+   "Giselle",
+   "Aurora"
+  ]
+ },
+ {
+  "id": 370,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "In which state was \"A Visit from St. Nicholas\" first published, in 1823?",
+  "answer": "New York",
+  "wrong": [
+   "Massachusetts",
+   "Pennsylvania",
+   "Virginia"
+  ]
+ },
+ {
+  "id": 371,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "Saint Nicholas was bishop of which ancient city?",
+  "answer": "Myra",
+  "wrong": [
+   "Antioch",
+   "Ephesus",
+   "Smyrna"
+  ]
+ },
+ {
+  "id": 372,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "In 1087, Saint Nicholas's relics were moved to which Italian city?",
+  "answer": "Bari",
+  "wrong": [
+   "Venice",
+   "Naples",
+   "Rome"
+  ]
+ },
+ {
+  "id": 373,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "Which author's 1809 \"History of New York\" helped make St. Nicholas popular in America?",
+  "answer": "Washington Irving",
+  "wrong": [
+   "Edgar Allan Poe",
+   "Nathaniel Hawthorne",
+   "Herman Melville"
+  ]
+ },
+ {
+  "id": 374,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "What is the Christmas gnome called in Sweden?",
+  "answer": "Tomte",
+  "wrong": [
+   "Kobold",
+   "Brownie",
+   "Leprechaun"
+  ]
+ },
+ {
+  "id": 375,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "In which year did NORAD's predecessor first track Santa?",
+  "answer": "1955",
+  "wrong": [
+   "1975",
+   "1940",
+   "1989"
+  ]
+ },
+ {
+  "id": 376,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "A misprinted phone number in whose ad started the NORAD Santa tracker?",
+  "answer": "Sears",
+  "wrong": [
+   "Macy's",
+   "Coca-Cola",
+   "Montgomery Ward"
+  ]
+ },
+ {
+  "id": 377,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "In the 1823 poem, what does the smoke from St. Nick's pipe encircle his head like?",
+  "answer": "A wreath",
+  "wrong": [
+   "A halo",
+   "A crown",
+   "A cloud"
+  ]
+ },
+ {
+  "id": 378,
+  "difficulty": "expert",
+  "category": "Santa Lore",
+  "q": "What is Finland's Santa called?",
+  "answer": "Joulupukki",
+  "wrong": [
+   "Julenisse",
+   "Tomte",
+   "Ded Moroz"
+  ]
+ },
+ {
+  "id": 379,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What is the name of the troll mother of Iceland's Yule Lads?",
+  "answer": "Grýla",
+  "wrong": [
+   "Krampa",
+   "Befana",
+   "Perchta"
+  ]
+ },
+ {
+  "id": 380,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "Which Icelandic Yule Lad steals spoons to lick them?",
+  "answer": "Spoon-Licker",
+  "wrong": [
+   "Door-Slammer",
+   "Window-Peeper",
+   "Candle-Beggar"
+  ]
+ },
+ {
+  "id": 381,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What often happens to the giant Gävle Goat in Sweden?",
+  "answer": "It gets burned down by vandals",
+  "wrong": [
+   "It is eaten by goats",
+   "It floats away",
+   "It is moved overnight"
+  ]
+ },
+ {
+  "id": 382,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "In the Czech Republic, which fish is often kept in the bathtub before Christmas?",
+  "answer": "Carp",
+  "wrong": [
+   "Trout",
+   "Salmon",
+   "Pike"
+  ]
+ },
+ {
+  "id": 383,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "In Ukraine and Poland, Christmas Eve dinner traditionally starts when?",
+  "answer": "When the first star appears",
+  "wrong": [
+   "At midnight",
+   "At noon",
+   "When the bells ring"
+  ]
+ },
+ {
+  "id": 384,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What are the mischievous goblins of Greek Christmas folklore called?",
+  "answer": "Kallikantzaroi",
+  "wrong": [
+   "Krampus",
+   "Tomte",
+   "Yule Lads"
+  ]
+ },
+ {
+  "id": 385,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What is the Basque Christmas gift-bringer, a charcoal maker, called?",
+  "answer": "Olentzero",
+  "wrong": [
+   "Caga Tió",
+   "Belsnickel",
+   "Tomte"
+  ]
+ },
+ {
+  "id": 386,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "Who started the modern Advent wreath in 1839 in Germany?",
+  "answer": "Johann Hinrich Wichern",
+  "wrong": [
+   "Martin Luther",
+   "Prince Albert",
+   "Johann Sebastian Bach"
+  ]
+ },
+ {
+  "id": 387,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What is \"Hogmanay\"?",
+  "answer": "Scotland's New Year's Eve celebration",
+  "wrong": [
+   "A Welsh Christmas carol",
+   "An Irish pudding",
+   "An English Boxing Day game"
+  ]
+ },
+ {
+  "id": 388,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What is the Welsh Christmas tradition with a decorated horse skull?",
+  "answer": "Mari Lwyd",
+  "wrong": [
+   "Calennig",
+   "Plygain",
+   "Eisteddfod"
+  ]
+ },
+ {
+  "id": 389,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What is the most popular Christmas dessert in Japan?",
+  "answer": "Strawberry shortcake",
+  "wrong": [
+   "Mochi",
+   "Cheesecake",
+   "Red bean buns"
+  ]
+ },
+ {
+  "id": 390,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "What do people carve in Oaxaca, Mexico, on the \"Night of the Radishes\"?",
+  "answer": "Radishes",
+  "wrong": [
+   "Pumpkins",
+   "Watermelons",
+   "Potatoes"
+  ]
+ },
+ {
+  "id": 391,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "Since 1947, which city has sent London's Trafalgar Square Christmas tree?",
+  "answer": "Oslo",
+  "wrong": [
+   "Stockholm",
+   "Copenhagen",
+   "Helsinki"
+  ]
+ },
+ {
+  "id": 392,
+  "difficulty": "expert",
+  "category": "Traditions",
+  "q": "In Iceland, what is the tradition of giving books on Christmas Eve called?",
+  "answer": "Jólabókaflóð (the Christmas Book Flood)",
+  "wrong": [
+   "Bókasafn",
+   "Jólakötturinn",
+   "Þorrablót"
+  ]
+ },
+ {
+  "id": 393,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "On \"Stir-up Sunday,\" which direction is Christmas pudding traditionally stirred?",
+  "answer": "East to west",
+  "wrong": [
+   "West to east",
+   "Counterclockwise",
+   "North to south"
+  ]
+ },
+ {
+  "id": 394,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "What is traditionally hidden in a British Christmas pudding for luck?",
+  "answer": "A silver coin",
+  "wrong": [
+   "A ring",
+   "A bean",
+   "An almond"
+  ]
+ },
+ {
+  "id": 395,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "What is hidden inside a French \"galette des rois\" for Epiphany?",
+  "answer": "A fève (small figurine)",
+  "wrong": [
+   "A coin",
+   "A walnut",
+   "A cherry"
+  ]
+ },
+ {
+  "id": 396,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "What are the Swedish saffron buns eaten on St. Lucia's Day called?",
+  "answer": "Lussekatter",
+  "wrong": [
+   "Kanelbullar",
+   "Semlor",
+   "Pepparkakor"
+  ]
+ },
+ {
+  "id": 397,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "What is the Mexican Christmas punch made with tejocotes?",
+  "answer": "Ponche navideño",
+  "wrong": [
+   "Horchata",
+   "Atole",
+   "Champurrado"
+  ]
+ },
+ {
+  "id": 398,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "\"Kourabiedes\" are sugar-dusted Christmas butter cookies from which country?",
+  "answer": "Greece",
+  "wrong": [
+   "Turkey",
+   "Italy",
+   "Spain"
+  ]
+ },
+ {
+  "id": 399,
+  "difficulty": "expert",
+  "category": "Christmas Food",
+  "q": "\"Pfeffernüsse\" are spiced Christmas cookies. What does the name mean?",
+  "answer": "Pepper nuts",
+  "wrong": [
+   "Spice balls",
+   "Snow drops",
+   "Honey bites"
+  ]
+ },
+ {
+  "id": 400,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "What were the first artificial Christmas trees in Germany made from?",
+  "answer": "Dyed goose feathers",
+  "wrong": [
+   "Plastic",
+   "Wire and paper",
+   "Tin"
+  ]
+ },
+ {
+  "id": 401,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "What was the earliest tinsel, from 1600s Germany, made of?",
+  "answer": "Real silver",
+  "wrong": [
+   "Plastic",
+   "Aluminum",
+   "Paper"
+  ]
+ },
+ {
+  "id": 402,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Who wrote the famous 1897 \"Yes, Virginia\" reply?",
+  "answer": "Francis Pharcellus Church",
+  "wrong": [
+   "Charles Dana",
+   "Joseph Pulitzer",
+   "Horace Greeley"
+  ]
+ },
+ {
+  "id": 403,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "What was the last name of the girl in \"Yes, Virginia, there is a Santa Claus\"?",
+  "answer": "O'Hanlon",
+  "wrong": [
+   "Johnson",
+   "Dickens",
+   "Church"
+  ]
+ },
+ {
+  "id": 404,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "What did Henry Cole commission in 1843?",
+  "answer": "The first commercial Christmas card",
+  "wrong": [
+   "The first London Christmas tree",
+   "The first Santa suit",
+   "The first Christmas cracker"
+  ]
+ },
+ {
+  "id": 405,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Who invented the Christmas cracker in 1847?",
+  "answer": "Tom Smith",
+  "wrong": [
+   "Henry Cole",
+   "Charles Dickens",
+   "Prince Albert"
+  ]
+ },
+ {
+  "id": 406,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Why is Australia's Christmas Island called that?",
+  "answer": "It was sighted on Christmas Day",
+  "wrong": [
+   "It is shaped like a tree",
+   "It has many pine trees",
+   "It hosts reindeer"
+  ]
+ },
+ {
+  "id": 407,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Apollo 8 astronauts gave a famous Christmas Eve broadcast in 1968 while orbiting what?",
+  "answer": "The Moon",
+  "wrong": [
+   "Mars",
+   "Earth's equator",
+   "The Sun"
+  ]
+ },
+ {
+  "id": 408,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Who invented electric Christmas tree lights in 1882?",
+  "answer": "Edward H. Johnson",
+  "wrong": [
+   "Thomas Edison",
+   "Nikola Tesla",
+   "Alexander Graham Bell"
+  ]
+ },
+ {
+  "id": 409,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Which monarch gave the first royal Christmas broadcast in 1932?",
+  "answer": "King George V",
+  "wrong": [
+   "Queen Victoria",
+   "Edward VIII",
+   "Elizabeth II"
+  ]
+ },
+ {
+  "id": 410,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "Which US state was the first to make Christmas a legal holiday, in 1836?",
+  "answer": "Alabama",
+  "wrong": [
+   "New York",
+   "Virginia",
+   "Massachusetts"
+  ]
+ },
+ {
+  "id": 411,
+  "difficulty": "expert",
+  "category": "History",
+  "q": "In which year did the Rockefeller Center tree tradition begin, with workers' tree?",
+  "answer": "1931",
+  "wrong": [
+   "1945",
+   "1912",
+   "1960"
+  ]
+ },
+ {
+  "id": 412,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "What is the genus name of reindeer?",
+  "answer": "Rangifer",
+  "wrong": [
+   "Cervus",
+   "Alces",
+   "Odocoileus"
+  ]
+ },
+ {
+  "id": 413,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "The Old English origin of \"mistletoe\" roughly means what?",
+  "answer": "Dung on a twig",
+  "wrong": [
+   "Kiss under a tree",
+   "Green bough",
+   "Winter berry"
+  ]
+ },
+ {
+  "id": 414,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "Who took the first photographs of single snowflakes, in 1885?",
+  "answer": "Wilson \"Snowflake\" Bentley",
+  "wrong": [
+   "Ansel Adams",
+   "Thomas Edison",
+   "George Eastman"
+  ]
+ },
+ {
+  "id": 415,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "What is the poinsettia's traditional name in Mexico?",
+  "answer": "Flor de Nochebuena",
+  "wrong": [
+   "Flor de Navidad",
+   "Rosa de Invierno",
+   "Estrella Roja"
+  ]
+ },
+ {
+  "id": 416,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "What is the genus name of holly?",
+  "answer": "Ilex",
+  "wrong": [
+   "Quercus",
+   "Abies",
+   "Taxus"
+  ]
+ },
+ {
+  "id": 417,
+  "difficulty": "expert",
+  "category": "Nature & Science",
+  "q": "Who is the poinsettia named after?",
+  "answer": "Joel Roberts Poinsett, first US ambassador to Mexico",
+  "wrong": [
+   "A French botanist",
+   "A Spanish queen",
+   "An Aztec king"
+  ]
+ },
+ {
+  "id": 418,
+  "difficulty": "expert",
+  "category": "Words & Language",
+  "q": "\"Noel\" likely comes from the Latin \"natalis,\" meaning what?",
+  "answer": "Birth",
+  "wrong": [
+   "Snow",
+   "News",
+   "Star"
+  ]
+ },
+ {
+  "id": 419,
+  "difficulty": "expert",
+  "category": "Words & Language",
+  "q": "\"Christmas\" comes from the Old English \"Cristes mæsse,\" meaning what?",
+  "answer": "Christ's Mass",
+  "wrong": [
+   "Christ's star",
+   "Christ's gift",
+   "Christ's feast"
+  ]
+ },
+ {
+  "id": 420,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "In \"Seinfeld,\" what are the \"Feats of\" at Festivus?",
+  "answer": "Strength",
+  "wrong": [
+   "Speed",
+   "Endurance",
+   "Courage"
+  ]
+ },
+ {
+  "id": 421,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "At Festivus, what is \"aired\" around the table?",
+  "answer": "Grievances",
+  "wrong": [
+   "Secrets",
+   "Debts",
+   "Old photos"
+  ]
+ },
+ {
+  "id": 422,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "In what year did \"A Charlie Brown Christmas\" first air?",
+  "answer": "1965",
+  "wrong": [
+   "1959",
+   "1972",
+   "1980"
+  ]
+ },
+ {
+  "id": 423,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "Who narrates \"Frosty the Snowman\" (1969)?",
+  "answer": "Jimmy Durante",
+  "wrong": [
+   "Burl Ives",
+   "Fred Astaire",
+   "Mickey Rooney"
+  ]
+ },
+ {
+  "id": 424,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "Who narrates \"Santa Claus Is Comin' to Town\" (1970) as the mailman?",
+  "answer": "Fred Astaire",
+  "wrong": [
+   "Jimmy Durante",
+   "Burl Ives",
+   "Danny Kaye"
+  ]
+ },
+ {
+  "id": 425,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "Who bans toys in Sombertown in \"Santa Claus Is Comin' to Town\" (1970)?",
+  "answer": "Burgermeister Meisterburger",
+  "wrong": [
+   "The Winter Warlock",
+   "Heat Miser",
+   "Professor Hinkle"
+  ]
+ },
+ {
+  "id": 426,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "Who voices Sam the Snowman in \"Rudolph\" (1964)?",
+  "answer": "Burl Ives",
+  "wrong": [
+   "Jimmy Durante",
+   "Bing Crosby",
+   "Fred Astaire"
+  ]
+ },
+ {
+  "id": 427,
+  "difficulty": "expert",
+  "category": "Christmas TV",
+  "q": "In \"Rudolph\" (1964), what is the name of Rudolph's doe girlfriend?",
+  "answer": "Clarice",
+  "wrong": [
+   "Holly",
+   "Ivy",
+   "Dolly"
+  ]
+ }
+]
