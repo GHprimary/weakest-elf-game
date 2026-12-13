@@ -4,7 +4,7 @@
  "rules2": "Each question sits on the Clatter Ladder, ten rungs tall. Get it right, and you earn that rung's points, and the ladder climbs!",
  "rules3": "Before you answer, you may bank it! Take the points you've cleared so far, and the ladder resets to the bottom. Don't worry, you still answer!",
  "rules4": "But get it wrong, or run out of time? You earn nothing, the bank is lost, and the ladder resets. Ouch!",
- "rules5": "Higher rungs mean harder questions. And when the round clock hits zero, anything unbanked melts away, like snow!",
+ "rules5": "Higher rungs mean harder questions. When the round clock hits zero, the lap is finished so everyone gets the same number of turns, and then anything unbanked melts away, like snow!",
  "rules6": "After every round but the last, you'll secretly vote for the Weakest Elf. They land on the Naughty List, and earn only half points next round. Choose wisely!",
  "rules7": "Nobody is knocked out! Four rounds, and the Final is worth the most. Most points wins, and scores stay secret until the big reveal!",
  "readyA": "Are we ready to begin...",
@@ -21,5 +21,6 @@
  "weakest": "The elves have spoken! You are the Weakest Elf... goodbye!",
  "finalIntro": "And now, the moment of truth!",
  "winnerLead": "And the winner of Weakest Elf... is...",
- "winnerTa": "Our champion! Congratulations! A round of applause for the very best elf!"
+ "winnerTa": "Our champion! Congratulations! A round of applause for the very best elf!",
+ "lowestFirst": "Lowest scores go first!"
 }

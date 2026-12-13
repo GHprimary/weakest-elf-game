@@ -26,8 +26,8 @@
  },
  "rules5": {
   "file": "rules5.mp3",
-  "dur": 5.76,
-  "text": "Higher rungs mean harder questions. And when the round clock hits zero, anything unbanked melts away, like snow!"
+  "dur": 9.12,
+  "text": "Higher rungs mean harder questions. When the round clock hits zero, the lap is finished so everyone gets the same number of turns, and then anything unbanked melts away, like snow!"
  },
  "rules6": {
   "file": "rules6.mp3",
@@ -113,5 +113,10 @@
   "file": "winnerTa.mp3",
   "dur": 4.92,
   "text": "Our champion! Congratulations! A round of applause for the very best elf!"
+ },
+ "lowestFirst": {
+  "file": "lowestFirst.mp3",
+  "dur": 1.46,
+  "text": "Lowest scores go first!"
  }
 }

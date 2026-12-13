@@ -108,3 +108,24 @@ svg.chr{display:block;width:1.25em;height:1.25em;margin:auto;overflow:visible}
 .av{overflow:hidden}.av svg.chr{width:1.45em;height:1.45em;margin-top:.14em}
 span.a svg.chr,.a svg.chr{display:inline-block;vertical-align:middle}
 .av{overflow:visible}.av svg.chr{border-radius:50%;overflow:hidden;margin-top:0;width:1.42em;height:1.42em}
+
+/* ---- game-show stage: characters waist-up behind festive lecterns in one semicircle (ends nearer the viewer) ---- */
+.colB{grid-template-rows:300px 118px minmax(0,1fr) 214px}
+.colB>.top{display:block;position:relative}
+.stage{position:relative;height:100%;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 100%,#1d4f8f55,#0000 72%)}
+.stagefloor{position:absolute;left:4%;right:4%;bottom:0;height:26px;border-radius:50%;background:radial-gradient(ellipse at 50% 50%,#9fe6ff33,#0000 70%)}
+.lec{position:absolute;width:var(--lw);height:var(--lh);transform:translateX(-50%)}
+.lec .lch{position:absolute;left:50%;top:0;width:calc(var(--lw)*1.0);height:calc(var(--lh)*.66);transform:translateX(-50%);overflow:hidden}
+.lec .lch svg.chr{width:100%;height:auto;display:block}
+.lec .lfr{position:absolute;left:0;right:0;bottom:0;height:44%;border-radius:10px 10px 6px 6px;background:linear-gradient(180deg,#b3162b,#7a0a1a 60%,#4d0410);border:3px solid #f4c430;box-shadow:0 6px 12px #0009,inset 0 0 0 2px #fff3,inset 0 8px 14px #ffffff22;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.lec .lfr::before{content:'';position:absolute;left:6%;right:6%;top:-7px;height:8px;border-radius:6px;background:repeating-linear-gradient(90deg,#2a9d3a 0 14px,#f4c430 14px 22px,#e01e37 22px 36px);box-shadow:0 0 6px #0006}
+.lec .lnm{font-weight:800;color:#fff;font-size:clamp(11px,calc(var(--lw)*.17),28px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;text-shadow:0 2px 0 #0008}
+.lec .nlm{position:absolute;top:-24px;right:-8px;font-size:max(16px,calc(var(--lw)*.2));filter:drop-shadow(0 2px 2px #0008);white-space:nowrap}
+.lec .spotl{position:absolute;left:50%;top:-8%;width:160%;height:112%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 30%,#fff6c8bb,#ffe27a33 45%,#0000 70%);opacity:0;pointer-events:none}
+.lec.cur .spotl{opacity:1;animation:spotpulse 1.6s ease-in-out infinite alternate}
+.lec.cur .lfr{border-color:#fff;box-shadow:0 0 0 4px #ffe27a,0 0 34px #ffd60a,0 6px 12px #0009}
+.lec.cur .lch{filter:drop-shadow(0 0 10px #ffe27a)}
+@keyframes spotpulse{to{opacity:.65}}
+.lec.off{filter:grayscale(.8) brightness(.6);opacity:.6}
+.bankchip{position:absolute;left:4px;top:2px;z-index:20;display:flex;align-items:center;gap:8px;padding:2px 14px 3px;border-radius:14px;background:linear-gradient(180deg,#7a5200ee,#3a1800f2);border:3px solid #ffd95a;box-shadow:0 0 20px #f4c43066}
+.bankchip span{font-size:26px}.bankchip small{font-size:15px;font-weight:800;letter-spacing:2px;color:#ffe9b0}.bankchip b{font-family:var(--font);font-size:36px;line-height:1}

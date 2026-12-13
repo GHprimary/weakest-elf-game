@@ -22,3 +22,8 @@ Node + express + ws + qrcode. `./start.sh` runs it on :3100 (log: server.log). S
 - **Narrator** (TV only, `public/narrator.js`): pre-generated clips in `public/narr/*.mp3` (+ `manifest.json` with lengths/text). Voice = Piper `en_GB-northern_english_male-medium` (stock British male neural voice, offline TTS). Regenerate with `tools/gen-narrator.py` (lines in `tools/narrator-lines.json`). Music ducks to .07 under the voice, SFX bus to half; the 🎵 button mutes it. The round-intro cutscene length comes from the clip lengths (server waits, then starts the round; `cfg.introMs` overrides for tests).
 - **Join drop**: new elves fall from the sky in the lobby (`lobbyDrops` in hostui.js, SFX `drop`). **Curtain**: red velvet, white seams, opens in 5.8 s.
 - Tests: `node sim.js`, `node tools/e2e-narrator.js` (~4 min, real timing), `node tools/check-drop.js`, `node tools/shots-narrator.js` / `shots-narrator2.js`.
+
+## Fair turn order & lectern stage
+- Round 1 order is random; Rounds 2, 3 and the Final go lowest total → highest (ties: fewest points last round, then random). Order is fixed per round and wraps lap by lap; joiners/reconnects are slotted in by total.
+- At clock zero the current lap is finished so everyone gets the same number of turns ("Last call!"), then unbanked points melt.
+- The TV shows every player waist-up behind a lectern (name only, no scores) in a semicircle: current player spotlit, Naughty List 🎅📜 marker, disconnected players dimmed. Scales 3–16 players.

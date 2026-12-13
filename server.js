@@ -7,7 +7,7 @@ const QBANK=QBANKS.real;
 // narrator clip lengths (public/narr/manifest.json, made by tools/gen-narrator.py): the server waits for the round-intro cutscene so no line is cut off
 let NARR={};try{NARR=JSON.parse(fs.readFileSync(path.join(__dirname,'public/narr/manifest.json'),'utf8'))}catch{}
 const nd=k=>(NARR[k]&&NARR[k].dur)||2.5;
-function introPlan(round,naughty){const keys=['round'+(round+1)];if(naughty)keys.push('naughtyHalf');const lead=round===3?2.0:1.2;const gap=.35;
+function introPlan(round,naughty){const keys=['round'+(round+1)];if(round>0)keys.push('lowestFirst');if(naughty)keys.push('naughtyHalf');const lead=round===3?2.0:1.2;const gap=.35;
  return{keys,lead,text:keys.map(k=>(NARR[k]&&NARR[k].text)||''),ms:Math.round((Math.max(0,lead+keys.reduce((a,k)=>a+nd(k),0)+gap*(keys.length-1)+.8))*1000)}}
 // QSET=silly (env) makes the silly TEST pack the default; /host?qset=silly or /host?qset=real overrides it per game. Real questions are the default.
 const DEFAULT_QSET=process.env.QSET==='silly'?'silly':'real';
@@ -42,20 +42,27 @@ class Game{
   // cutscene: the TV narrator explains the round; the server starts the round by itself when the lines are done (cfg.introMs overrides, for tests)
   this.intro=introPlan(this.round,!!this.naughty);this.stageEnds=Date.now()+(this.cfg.introMs||Math.max(6500,this.intro.ms));this.introSecs=(this.stageEnds-Date.now())/1000;this.broadcast()}
  startRound(){const ps=this.active();if(!ps.length)return;this.phase='play';this.rung=0;this.bankLost=0;
-  // rotate: round r starts r players later than round 0's order
-  if(!this.order)this.order=shuffle(ps.map(p=>p.id));for(const p of ps)if(!this.order.includes(p.id))this.order.push(p.id);
-  this.order=this.order.filter(id=>this.players.get(id)&&!this.players.get(id).left);
-  const k=this.order.length?this.round%this.order.length:0;this.order=[...this.order.slice(k),...this.order.slice(0,k)];
-  this.ti=-1;this.played=new Set();this.roundPts={};for(const p of ps){p.roundPts=0;p.roundCorrect=0}
+  // fair turn order: round 1 is random; rounds 2, 3 and the Final go from the lowest total points to the highest
+  // (ties: fewest points in the previous round, then random). The order stays fixed for the whole round, lap after lap.
+  if(this.round===0||!this.order){this.order=shuffle(ps.map(p=>p.id))}
+  else{this.prevPts={};for(const p of this.players.values())this.prevPts[p.id]=p.roundPts||0;this.order=ps.map(p=>p.id).map(id=>({id,r:Math.random()})).sort((a,b)=>this.players.get(a.id).score-this.players.get(b.id).score||(this.prevPts[a.id]||0)-(this.prevPts[b.id]||0)||a.r-b.r).map(x=>x.id)}
+  this.startScores=Object.fromEntries([...this.players.values()].map(p=>[p.id,p.score]));this.ti=-1;this.played=new Set();this.lap=[];this.lapPos=0;this.turns={};this.roundPts={};for(const p of ps){p.roundPts=0;p.roundCorrect=0}
   this.roundEndsAt=Date.now()+this.cfg.roundSecs[this.round]*1000;this.clockOut=false;this.qNo=0;this.nextTurn()}
  eligible(id){const p=this.players.get(id);return p&&!p.left&&isOn(p)}
+ // a lap = every player who is in the game when the lap starts gets one turn; kicked/banned/left players and players who are offline
+ // drop out of the lap; players who join or come back mid-lap join the NEXT lap (no extra turns for others)
+ newLap(){this.lap=this.order.filter(id=>{const p=this.players.get(id);return p&&!p.left});this.lapPos=0;this.lapNo=(this.lapNo||0)+1}
+ lapRest(){return this.lap.slice(this.lapPos).filter(id=>this.eligible(id))}
  nextTurn(){if(this.phase!=='play')return;
-  const all=this.order.filter(id=>this.players.get(id)&&!this.players.get(id).left);
   if(this.forceEnd){this.forceEnd=false;return this.endRound()}if(Date.now()>=this.roundEndsAt)this.clockOut=true;
-  if(this.clockOut&&all.every(id=>this.played.has(id)||!this.eligible(id)))return this.endRound();
-  const n=this.order.length;let tries=0;
-  do{this.ti=(this.ti+1)%n;tries++}while(tries<=n&&(!this.eligible(this.order[this.ti])||(this.clockOut&&this.played.has(this.order[this.ti]))));
-  if(tries>n)return this.endRound();
+  if(!this.lap.length||this.lapPos>=this.lap.length){   // lap finished
+   if(this.clockOut)return this.endRound();
+   if(!this.order.some(id=>this.eligible(id)))return this.endRound();
+   this.newLap();if(!this.lapRest().length)return this.endRound()}
+  while(this.lapPos<this.lap.length&&!this.eligible(this.lap[this.lapPos]))this.lapPos++;
+  if(this.lapPos>=this.lap.length)return this.nextTurn();
+  const nx=this.lap[this.lapPos++];this.ti=this.order.indexOf(nx);
+  this.turns[nx]=(this.turns[nx]||0)+1;
   this.cur=this.order[this.ti];this.banked=null;this.guesses={};this.answer=null;
   if(this.bank()>0){this.stage='bank';this.stageEnds=Date.now()+this.cfg.bankSecs*1000}else this.askQuestion();
   this.broadcast()}
@@ -66,7 +73,7 @@ class Game{
  pickQ(tier){for(const d of [0,1,-1,2,-2,3,-3]){const t=tier+d;if(t<0||t>3)continue;const pool=QBANKS[this.qset].filter(q=>q.difficulty===TIERS[t]&&!this.used.has(q.id));if(pool.length){const q=pool[Math.floor(Math.random()*pool.length)];this.used.add(q.id);const opts=shuffle([q.answer,...q.wrong]);return{id:q.id,q:q.q,cat:q.category,diff:q.difficulty,opts,correct:opts.indexOf(q.answer)}}}
   this.used.clear();return this.pickQ(tier)}
  answerQ(choice){if(this.stage!=='question')return;clearTimeout(this.t);const p=this.players.get(this.cur),q=this.q;this.answer=choice;
-  const ok=choice===q.correct,val=this.rungVal();this.played.add(this.cur);
+  const ok=choice===q.correct,val=this.rungVal();
   if(ok){const earn=this.naughty===p.id?Math.floor(val/2):val;p.score+=earn;p.roundPts+=earn;p.roundCorrect++;this.result={ok:true,earn,val,half:this.naughty===p.id,top:this.rung===9};if(this.rung<9)this.rung++}
   else{this.result={ok:false,lost:this.bank(),timeout:choice==null};this.rung=0}
   this.log.push({r:this.round,t:ok?'right':'wrong',p:p.id,earn:ok?this.result.earn:0,qid:q.id});
@@ -98,15 +105,26 @@ class Game{
   else if(this.phase==='vote'&&now>=this.stageEnds)this.closeVote();
   else if(this.phase==='voteReveal'&&now>=this.stageEnds)this.stepReveal();
   else if(this.phase==='final'&&this.stageEnds&&now>=this.stageEnds)this.stepFinal()}
+ // slot a mid-game joiner / returning kicked player into the round order: round 1 keeps its random order (append);
+ // later rounds insert by total points (ties: previous-round points, then before equals)
+ slotIn(id){if(!this.order)return;if(this.order.includes(id))return;
+  if(this.round<=0){this.order.push(id);return}
+  const key=x=>[x.score,(this.prevPts&&this.prevPts[x.id])||0];const a=key(this.players.get(id));
+  let i=this.order.findIndex(x=>{const b=key(this.players.get(x));return b[0]>a[0]||(b[0]===a[0]&&b[1]>a[1])});if(i<0)i=this.order.length;
+  this.order.splice(i,0,id);
+  if(this.lap&&this.phase==='play'){   // joins the current lap only if its place is still ahead in this lap
+   const before=this.order.slice(0,i).reverse().find(x=>this.lap.includes(x));const at=before?this.lap.indexOf(before)+1:0;
+   if(at>=this.lapPos)this.lap.splice(at,0,id)}}
  // ---------- views ----------
  mini(p){return p&&{id:p.id,name:p.name,avatar:p.avatar,connected:isOn(p)}}
- upNext(){if(this.phase!=='play')return[];const n=this.order.length,out=[];for(let k=0;k<n&&out.length<Math.min(n,8);k++){const id=this.order[(this.ti+k)%n];if(this.eligible(id)&&!(this.clockOut&&k>0&&this.played.has(id)))out.push({...this.mini(this.players.get(id)),k:out.length})}return out}
- turnsUntil(id){if(this.phase!=='play')return null;const n=this.order.length;let c=0;for(let k=0;k<n;k++){const x=this.order[(this.ti+k)%n];if(x===id)return c;if(this.eligible(x))c++}return null}
+ lapSeq(){const seq=[this.cur,...this.lapRest()];if(!this.clockOut){for(const id of this.order){const p=this.players.get(id);if(p&&!p.left)seq.push(id)}}return seq}
+ upNext(){if(this.phase!=='play')return[];const out=[];for(const id of this.lapSeq()){if(out.length>=Math.min(this.order.length,8))break;if(this.eligible(id)||id===this.cur)out.push({...this.mini(this.players.get(id)),k:out.length})}return out}
+ turnsUntil(id){if(this.phase!=='play')return null;let c=0;for(const x of this.lapSeq()){if(x===id)return c;if(this.eligible(x))c++}return null}
  common(){return{qset:this.qset,qSecs:this.cfg.qSecs,phase:this.phase,paused:this.paused,now:Date.now(),round:this.round,roundName:ROUND_NAMES[this.round],ladder:LADDERS[this.round]||null,ladders:LADDERS,naughty:this.mini(this.players.get(this.naughty))}}
  playView(forId){const p=this.players.get(this.cur),q=this.q,showQ=this.stage!=='bank';
   return{stage:this.stage,cur:this.mini(p),rung:this.rung,rungVal:this.rungVal(),bank:this.bank(),roundEndsAt:this.roundEndsAt,roundSecs:this.cfg.roundSecs[this.round],clockOut:this.clockOut,stageEnds:this.stageEnds,stageSecs:this.stage==='bank'?this.cfg.bankSecs:this.stage==='question'?this.cfg.qSecs:this.cfg.revealMs/1000,
    q:showQ&&q?{q:q.q,opts:q.opts,diff:q.diff,cat:q.cat,no:this.qNo,correct:this.stage==='reveal'?q.correct:undefined}:null,banked:this.banked,answer:this.stage==='reveal'?this.answer:undefined,result:this.stage==='reveal'?this.result:null,upNext:this.upNext(),
-   remaining:this.clockOut?this.order.filter(id=>this.eligible(id)&&!this.played.has(id)).length:null,isNaughtyTurn:this.naughty===this.cur}}
+   remaining:this.clockOut?this.lapRest().length:null,isNaughtyTurn:this.naughty===this.cur}}
  hostView(){const c=this.common(),ps=this.active();const roster=ps.map(p=>({...this.mini(p)}));
   if(this.phase==='lobby')return{...c,code:this.code,joinUrl:this.joinUrl,players:roster,cfg:this.cfg};
   if(this.phase==='play')return{...c,roster,...this.playView()};
@@ -150,17 +168,17 @@ async function handle(ws,m){if(!m||typeof m.t!=='string')return;
    for(const k of ['bankSecs','qSecs','introMs','revealMs','voteSecs','voteStepMs','timeupMs'])if(s[k]!=null&&+s[k]>0)g.cfg[k]=+s[k];g.broadcast()}
   else if(m.t==='host:kick'){const p=g.players.get(m.pid);if(p&&!p.left){send(p.ws,{t:'kicked'});g.leave(p)}}
   else if(m.t==='host:ban'){const p=g.players.get(m.pid);if(p){g.banned.add(p.id);send(p.ws,{t:'banned'});const w=p.ws;p.ws=null;g.leave(p);g.players.delete(p.id);if(g.order)g.order=g.order.filter(x=>x!==p.id);setTimeout(()=>{try{w&&w.close()}catch{}},300);g.broadcast()}}
-  else if(m.t==='host:debug'&&process.env.WE_DEBUG)send(ws,{t:'debug',correct:g.q?.correct,cur:g.cur,scores:[...g.players.values()].map(p=>({id:p.id,name:p.name,score:p.score,roundPts:p.roundPts})),used:g.used.size,log:g.log,history:g.history,naughty:g.naughty,rung:g.rung,order:g.order});
+  else if(m.t==='host:debug'&&process.env.WE_DEBUG)send(ws,{t:'debug',correct:g.q?.correct,cur:g.cur,scores:[...g.players.values()].map(p=>({id:p.id,name:p.name,score:p.score,roundPts:p.roundPts})),used:g.used.size,log:g.log,history:g.history,naughty:g.naughty,rung:g.rung,order:g.order,startScores:g.startScores,turns:g.turns,lapNo:g.lapNo,lap:g.lap,lapPos:g.lapPos});
   return}
  if(m.t==='join'){const g=games.get(String(m.code||'').trim());if(!g)return send(ws,{t:'error',msg:'Game not found. Check the code.'});
   if(m.pid&&g.banned.has(m.pid))return send(ws,{t:'banned'});
   let p=m.pid&&g.players.get(m.pid);
-  if(p){if(p.ws&&p.ws!==ws)try{p.ws.close()}catch{};p.ws=ws;clearTimeout(p.leaveTimer);if(p.left){p.left=false;if(g.order&&!g.order.includes(p.id))g.order.push(p.id)}}
+  if(p){if(p.ws&&p.ws!==ws)try{p.ws.close()}catch{};p.ws=ws;clearTimeout(p.leaveTimer);if(p.left){p.left=false;if(g.order&&!g.order.includes(p.id))g.slotIn(p.id)}}
   else{if(g.phase==='final')return send(ws,{t:'error',msg:'This game has ended.'});
    if(g.active().length>=MAXP)return send(ws,{t:'error',msg:`Game is full (${MAXP} players).`});
    let name=clipName(m.name);if(!name)return send(ws,{t:'error',msg:'Enter a nickname.'});
    const taken=new Set(g.active().map(x=>x.name.toLowerCase()));const base=name;let n=2;while(taken.has(name.toLowerCase()))name=`${clipName(base,NAME_MAX-String(n).length-1)} ${n++}`;
-   p={id:crypto.randomUUID(),name,score:0,roundPts:0,ws,avatar:m.outfit&&typeof m.outfit==='object'?AVA.norm(m.outfit):null};g.players.set(p.id,p);if(g.order)g.order.push(p.id)}
+   p={id:crypto.randomUUID(),name,score:0,roundPts:0,ws,avatar:m.outfit&&typeof m.outfit==='object'?AVA.norm(m.outfit):null};g.players.set(p.id,p);if(g.order)g.slotIn(p.id)}
   ws.code=g.code;ws.role='player';ws.pid=p.id;send(ws,{t:'joined',pid:p.id,name:p.name,code:g.code});g.broadcast();return}
  const g=games.get(ws.code),p=g&&g.players.get(ws.pid);if(!p||p.left||p.ws!==ws)return;
  if(m.t==='avatar'){if(m.avatar&&typeof m.avatar==='object'){p.avatar=AVA.norm(m.avatar);g.broadcast()}return}
