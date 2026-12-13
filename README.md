@@ -15,3 +15,10 @@ Node + express + ws + qrcode. `./start.sh` runs it on :3100 (log: server.log). S
 - ./start-public.sh [QSET=real] tries a cloudflared quick tunnel then starts the server detached (logs/server.log, logs/tunnel.log). cloudflared needs outbound port 7844, which this box blocks, so the tunnel cannot register here; set PUBLIC_URL to any reachable address instead.
 - Switch back to real questions: ./start.sh (no QSET) or open /host?qset=real.
 
+
+
+## Narrator, join drop, velvet curtain, 8 s timer (Dec 2026)
+- **Answer timer is 8 s** (server `cfg.qSecs`; the bank decision stays 6 s). TV/phone countdowns read the server value.
+- **Narrator** (TV only, `public/narrator.js`): pre-generated clips in `public/narr/*.mp3` (+ `manifest.json` with lengths/text). Voice = Piper `en_GB-northern_english_male-medium` (stock British male neural voice, offline TTS). Regenerate with `tools/gen-narrator.py` (lines in `tools/narrator-lines.json`). Music ducks to .07 under the voice, SFX bus to half; the 🎵 button mutes it. The round-intro cutscene length comes from the clip lengths (server waits, then starts the round; `cfg.introMs` overrides for tests).
+- **Join drop**: new elves fall from the sky in the lobby (`lobbyDrops` in hostui.js, SFX `drop`). **Curtain**: red velvet, white seams, opens in 5.8 s.
+- Tests: `node sim.js`, `node tools/e2e-narrator.js` (~4 min, real timing), `node tools/check-drop.js`, `node tools/shots-narrator.js` / `shots-narrator2.js`.

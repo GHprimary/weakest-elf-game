@@ -4,7 +4,7 @@ function bcd(v,cls,tick){const rem=Math.max(0,left(v.stageEnds));return `<div cl
  `<b>${Math.ceil(rem)}</b><small>SEC</small></div>`}
 (()=>{const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;let lastTick=null,lastKey='';
  function frame(){const els=document.querySelectorAll('.bcd');const paused=typeof V!=='undefined'&&V&&V.paused;
-  if(els.length&&!paused){for(const e of els){const secs=+e.dataset.secs||6;const rem=Math.max(0,(+e.dataset.end+SKEW-Date.now())/1000);
+  if(els.length&&!paused){for(const e of els){const secs=+e.dataset.secs||8;const rem=Math.max(0,(+e.dataset.end+SKEW-Date.now())/1000);
     const frac=Math.min(1,rem/secs);e.querySelector('.prg').setAttribute('stroke-dashoffset',(100*(1-frac)).toFixed(2));
     const n=Math.ceil(rem);if(e.dataset.n!==String(n)){e.dataset.n=n;e.querySelector('b').textContent=n;if(!reduce){e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')}}
     e.classList.toggle('low',rem<=2&&rem>0);

@@ -1,0 +1,117 @@
+{
+ "welcome": {
+  "file": "welcome.mp3",
+  "dur": 3.12,
+  "text": "Ladies and gentlemen, boys and girls… welcome… to Weakest Elf!"
+ },
+ "rules1": {
+  "file": "rules1.mp3",
+  "dur": 8.57,
+  "text": "Right then, here's how it works! Everyone plays every round, taking turns to answer Christmas trivia on their phones. You get eight seconds a question, so think fast!"
+ },
+ "rules2": {
+  "file": "rules2.mp3",
+  "dur": 6.1,
+  "text": "Each question sits on the Clatter Ladder, ten rungs tall. Get it right, and you earn that rung's points, and the ladder climbs!"
+ },
+ "rules3": {
+  "file": "rules3.mp3",
+  "dur": 7.32,
+  "text": "Before you answer, you may bank it! Take the points you've cleared so far, and the ladder resets to the bottom. Don't worry, you still answer!"
+ },
+ "rules4": {
+  "file": "rules4.mp3",
+  "dur": 5.64,
+  "text": "But get it wrong, or run out of time? You earn nothing, the bank is lost, and the ladder resets. Ouch!"
+ },
+ "rules5": {
+  "file": "rules5.mp3",
+  "dur": 5.76,
+  "text": "Higher rungs mean harder questions. And when the round clock hits zero, anything unbanked melts away, like snow!"
+ },
+ "rules6": {
+  "file": "rules6.mp3",
+  "dur": 8.09,
+  "text": "After every round but the last, you'll secretly vote for the Weakest Elf. They land on the Naughty List, and earn only half points next round. Choose wisely!"
+ },
+ "rules7": {
+  "file": "rules7.mp3",
+  "dur": 8.02,
+  "text": "Nobody is knocked out! Four rounds, and the Final is worth the most. Most points wins, and scores stay secret until the big reveal!"
+ },
+ "readyA": {
+  "file": "readyA.mp3",
+  "dur": 1.2,
+  "text": "Are we ready to begin…"
+ },
+ "readyB": {
+  "file": "readyB.mp3",
+  "dur": 1.1,
+  "text": "The Weakest Elf?"
+ },
+ "round1": {
+  "file": "round1.mp3",
+  "dur": 5.21,
+  "text": "Round one! Ten rungs on the Clatter Ladder. Answer right to climb… or bank it, and play it safe!"
+ },
+ "round2": {
+  "file": "round2.mp3",
+  "dur": 3.7,
+  "text": "Round two! The questions get tougher, and the Clatter Ladder is worth more!"
+ },
+ "round3": {
+  "file": "round3.mp3",
+  "dur": 4.37,
+  "text": "Round three! The questions get fiendish, and the Clatter Ladder is worth even more!"
+ },
+ "round4": {
+  "file": "round4.mp3",
+  "dur": 4.97,
+  "text": "The Final! Everybody plays, the ladder is worth the most, and the most points wins!"
+ },
+ "naughtyHalf": {
+  "file": "naughtyHalf.mp3",
+  "dur": 2.3,
+  "text": "The Naughty List elf earns only half points!"
+ },
+ "lastCall": {
+  "file": "lastCall.mp3",
+  "dur": 2.16,
+  "text": "Last call! Finish those turns!"
+ },
+ "timeUp": {
+  "file": "timeUp.mp3",
+  "dur": 2.38,
+  "text": "And that's time! Pencils down, elves!"
+ },
+ "voteOpen": {
+  "file": "voteOpen.mp3",
+  "dur": 2.35,
+  "text": "Time to vote! Who is the Weakest Elf?"
+ },
+ "votesIn": {
+  "file": "votesIn.mp3",
+  "dur": 0.96,
+  "text": "The votes are in!"
+ },
+ "weakest": {
+  "file": "weakest.mp3",
+  "dur": 2.71,
+  "text": "The elves have spoken! You are the Weakest Elf… goodbye!"
+ },
+ "finalIntro": {
+  "file": "finalIntro.mp3",
+  "dur": 1.61,
+  "text": "And now, the moment of truth!"
+ },
+ "winnerLead": {
+  "file": "winnerLead.mp3",
+  "dur": 1.73,
+  "text": "And the winner of Weakest Elf… is…"
+ },
+ "winnerTa": {
+  "file": "winnerTa.mp3",
+  "dur": 4.92,
+  "text": "Our champion! Congratulations! A round of applause for the very best elf!"
+ }
+}

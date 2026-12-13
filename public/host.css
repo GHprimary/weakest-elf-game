@@ -123,3 +123,43 @@ button.cane{font:800 34px var(--body);cursor:pointer;color:#fff}
 /* sound hint + test-pack badge */
 #sndhint{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:950;padding:7px 18px;border-radius:999px;background:#0b2a5acc;border:2px solid #9fe6ff;color:#fff;font:700 20px/1 var(--font,sans-serif);letter-spacing:.5px;display:none;pointer-events:none;box-shadow:0 0 18px #9fe6ff66}
 .brand .testpack{display:inline-block;margin-top:3px;padding:1px 10px;border-radius:999px;background:#ffd23f;color:#3b2a00;font-size:17px;font-weight:800;letter-spacing:1.5px}
+
+/* ---- join drop (lobby) ---- */
+.pgrid .pc{animation:none}  /* no re-pop of every card on each join: only the new elf animates (the drop) */
+.pc.dropping{visibility:hidden;animation:none}
+.pc.pcg{position:absolute!important;z-index:450;margin:0;pointer-events:none;animation:pcdrop 1.6s both;transform-origin:50% 100%}
+.pc.pcg .kb{display:none!important}
+@keyframes pcdrop{
+ 0%{transform:translateY(var(--fy)) rotate(-12deg);animation-timing-function:cubic-bezier(.5,0,.9,.55)}
+ 52%{transform:translateY(0) rotate(0) scale(1,1);animation-timing-function:ease-out}
+ 55%{transform:translateY(0) scale(1.14,.8);animation-timing-function:ease-out}
+ 68%{transform:translateY(-46px) scale(.96,1.05);animation-timing-function:ease-in}
+ 84%{transform:translateY(0) scale(1.07,.92);animation-timing-function:ease-out}
+ 91%{transform:translateY(-12px) scale(1,1);animation-timing-function:ease-in}
+ 96%{transform:translateY(0) scale(1.02,.98)}
+ 100%{transform:translateY(0) scale(1,1)}}
+/* ---- rules read aloud: the line being spoken lights up ---- */
+.rcard li{transition:opacity .35s,background .35s,transform .35s;border-radius:14px;padding:2px 10px;margin-left:-10px}
+.rcard.sp li:not(.say){opacity:.45}
+.rcard li.say{background:linear-gradient(90deg,#fff2b8,#ffe27a55);box-shadow:0 0 0 3px #f4c430,0 0 26px #ffd60a99;transform:translateX(10px)}
+#readyov{position:absolute;inset:0;z-index:300;background:radial-gradient(ellipse at 50% 50%,#04122cf2,#020a1afa);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;font-family:var(--font);text-align:center;animation:rdfade .6s both}
+#readyov .r1{font-size:112px;color:#fff;text-shadow:0 0 30px #9fe6ff,0 6px 0 #05203f;animation:rdin .9s both}
+#readyov .r2{font-size:190px;line-height:1;color:#ffe27a;text-shadow:0 0 50px #ffd60a,0 8px 0 #5a0010;animation:rdslam .7s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes rdfade{from{opacity:0}}@keyframes rdin{from{transform:scale(.7);opacity:0}}@keyframes rdslam{from{transform:scale(2.6);opacity:0}}
+/* ---- round cutscene ---- */
+.ri.cut .rib{gap:16px}
+.rkick{font-family:var(--font);font-size:44px;letter-spacing:10px;color:#9fe6ff;text-shadow:0 0 18px #5ec8ff}
+.ri.cut .rib h1{font-size:190px;animation:rdslam .8s cubic-bezier(.2,1.4,.4,1) both}
+.capt{background:#04122ccc;border:3px solid #9fe6ffaa;border-radius:24px;padding:14px 30px;max-width:1000px;box-shadow:0 0 24px #5ec8ff55}
+.capt p{font-size:40px;line-height:1.2;font-style:italic;color:#fff;margin:6px 0}
+.cutbar{width:min(900px,90%);height:16px;border-radius:99px;background:#ffffff22;overflow:hidden;box-shadow:0 0 14px #5ec8ff55}
+.cutbar i{display:block;height:100%;width:100%;transform-origin:left;background:linear-gradient(90deg,#8fe3ff,#fff);animation:cutbar linear both}
+@keyframes cutbar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+
+.ri.cut .rib{gap:10px;padding:18px 30px}
+.ri.cut .rib h1{font-size:150px}
+.ri.cut .rib .rng{font-size:58px}
+.rkick{font-size:36px;letter-spacing:9px}
+.capt{padding:8px 26px}.capt p{font-size:33px;margin:4px 0}
+.ri.cut .rinl{font-size:28px;padding:8px 22px}.ri.cut .rinl .a{font-size:56px}
+.ri.cut .rib button.cane{margin:4px auto 0;padding:10px 34px;font-size:28px;min-width:180px}

@@ -6,7 +6,8 @@ async function game(N,opt={}){const host=new WebSocket(U);let hv=null,code,dbgQ=
  host.on('message',d=>{const m=JSON.parse(d);if(m.t==='created')code=m.code;if(m.t==='view')hv=m.v;if(m.t==='debug')dbgQ.shift()?.(m)});
  await new Promise(r=>host.on('open',r));host.send(JSON.stringify({t:'host:create'}));while(!code)await sleep(10);
  const H=(t,x={})=>host.send(JSON.stringify({t,...x}));const debug=()=>new Promise(r=>{dbgQ.push(r);H('host:debug')});
- H('host:settings',{cfg:{roundSecs:[6,6,6,6],bankSecs:.4,qSecs:.8,revealMs:60,voteSecs:4,voteStepMs:20,timeupMs:40}});
+ await sleep(100);ok(hv&&hv.cfg&&hv.cfg.qSecs===8&&hv.cfg.bankSecs===6,'default timers: 8 s to answer, 6 s bank decision');
+ H('host:settings',{cfg:{roundSecs:[6,6,6,6],bankSecs:.4,qSecs:.8,revealMs:60,voteSecs:4,voteStepMs:20,timeupMs:40,...(opt.realIntro?{}:{introMs:40})}});
  const bots=[];const names=['Gage','Mom','Pop','Leo','Dad','Nana','Uncle Bob','Tia','🎅🎄🦌✨🎁🔔⛄🍪🎄🎄🎄🎄🎄','WWWWWWWWWWWWWWWW','Gage','Kim','Jo','Al','Bea','Cy'];
  function bot(i,pid){const b=bots[i]||{i,views:0};bots[i]=b;b.ws=new WebSocket(U);b.ws.on('open',()=>b.ws.send(JSON.stringify(pid?{t:'join',code,pid}:{t:'join',code,name:names[i%names.length],...(i%5===4?{}:{outfit:AVA.random()})})));
   b.ws.on('message',async d=>{const m=JSON.parse(d);if(m.t==='joined'){b.pid=m.pid;b.name=m.name}if(m.t==='kicked')b.kicked=true;if(m.t!=='view')return;const v=m.v;b.v=v;b.views++;
@@ -23,7 +24,8 @@ async function game(N,opt={}){const host=new WebSocket(U);let hv=null,code,dbgQ=
  H('host:next');for(let k=0;k<200&&hv.phase!=='rules';k++)await sleep(25);ok(hv.phase==='rules','rules screen');
  let kicked=false,rounds=0;const t0=Date.now();const TR=[];let lastPh='';
  while(hv.phase!=='final'||!hv.done){await sleep(25);{const k=hv.phase+'/'+hv.round+'/'+(hv.stage||'');if(k!==lastPh&&hv.phase!=='play'){lastPh=k;TR.push(((Date.now()-t0)/1000|0)+'s '+k)}}if(Date.now()-t0>300000){ok(false,'timeout in phase '+hv.phase+' '+JSON.stringify({round:hv.round,stage:hv.stage,cur:hv.cur&&hv.cur.name,done:hv.done,shown:hv.standings&&hv.standings.filter(x=>x.shown).length,of:hv.standings&&hv.standings.length,stageIn:hv.stageEnds&&hv.stageEnds-Date.now(),paused:hv.paused,trace:TR.slice(-12)}));break}
-  if(['rules','roundIntro','naughty'].includes(hv.phase)){if(hv.phase==='roundIntro')rounds++;H('host:next');await sleep(60)}
+  if(['rules','roundIntro','naughty'].includes(hv.phase)){if(hv.phase==='roundIntro'){rounds++;if(opt.realIntro){const w=hv.stageEnds-hv.now;ok(w>=6000&&w<=10500&&hv.introKeys&&hv.introKeys[0]==='round'+(hv.round+1)&&(hv.round===0?hv.introKeys.length===1:hv.introKeys[1]==='naughtyHalf'),'round cutscene: server waits 6-10.5 s for the narrator ('+w+' ms, '+JSON.stringify(hv.introKeys)+')');checks.intro=(checks.intro||0)+1;
+    if(checks.intro===1){await sleep(900);}}}H('host:next');await sleep(60)}
   if(hv.phase==='play'){if(JSON.stringify(hv).includes('"score"'))checks.hostLeak=1;
    if(!kicked&&hv.round===0&&N>=6&&hv.stage==='question'){const tgt=bots[3];const dd=await debug();checks.preKick=dd.scores.find(s=>s.id===tgt.pid).score;kicked=true;H('host:kick',{pid:tgt.pid});await sleep(150);
     ok(tgt.kicked,'kicked player notified');ok(!hv.roster.find(r=>r.id===tgt.pid),'kicked player removed from roster');bot(3,tgt.pid);await sleep(200);const d2=await debug();
@@ -54,5 +56,5 @@ async function game(N,opt={}){const host=new WebSocket(U);let hv=null,code,dbgQ=
  const bb=bots[1];H('host:ban',{pid:bb.pid});await sleep(150);const w=new WebSocket(U);const got=await new Promise(r=>{w.on('open',()=>w.send(JSON.stringify({t:'join',code,pid:bb.pid})));w.on('message',d=>r(JSON.parse(d).t))});ok(got==='banned'||got==='error','banned account cannot rejoin');w.close();
  for(const b of bots)b.ws.close();host.close();return {maxR,tie:checks.tie||0}}
 (async()=>{const srv=spawn('node',['server.js'],{env:{...process.env,PORT,WE_DEBUG:'1',LEAVE_MS:'1500'},stdio:['ignore','inherit','inherit']});await sleep(800);
- try{for(const [n,o] of [[3,{cycle:true,acc:1,bankP:0,skipP:0}],[6,{pause:true,skip:true}],[10,{acc:.9,bankP:.1}],[16,{}]].filter(([n])=>!process.env.SIZES||process.env.SIZES.split(',').includes(String(n)))){console.log(`▶ ${n} players`,JSON.stringify(o));const r=await game(n,o);if(n===3)ok(r.tie>0,'tie-break exercised');if(n===3)ok(r.maxR>0,'ladder cap (top rung answered) exercised')}}
+ try{for(const [n,o] of [[3,{cycle:true,acc:1,bankP:0,skipP:0,realIntro:true}],[6,{pause:true,skip:true}],[10,{acc:.9,bankP:.1}],[16,{}]].filter(([n])=>!process.env.SIZES||process.env.SIZES.split(',').includes(String(n)))){console.log(`▶ ${n} players`,JSON.stringify(o));const r=await game(n,o);if(n===3)ok(r.tie>0,'tie-break exercised');if(n===3)ok(r.maxR>0,'ladder cap (top rung answered) exercised')}}
  catch(e){console.log(e);fails++}srv.kill();console.log(fails?`❌ ${fails} failures`:'✅ ALL CHECKS PASSED');process.exit(fails?1:0)})();

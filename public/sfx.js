@@ -49,8 +49,9 @@ const SFX=(()=>{
   score(){const T=ac.currentTime+.02;jingle(T,8);[784,880,988,1175].forEach((f,i)=>bell(T+i*.08,f,.1));return 1},
   big(){const T=ac.currentTime+.02;jingle(T,12);[523,659,784,1047,784,1047].forEach((f,i)=>bell(T+i*.12,f,.13));return 1.5},
   hoho(){const T=ac.currentTime+.02;[196,175,196].forEach((f,i)=>{tone(T+i*.28,f,.24,'sawtooth',.11,{lp:900,to:f*.9,sl:1});tone(T+i*.28,f*2,.22,'sine',.1)});jingle(T+.85,6);return 1.4},
-  curtain(){const T=ac.currentTime+.02;noise(T,.9,{type:'bandpass',f:400,f2:4200,q:1.2,v:.3,a:.3});jingle(T,16,.06,.7);[60,64,67,72,76,79,84].forEach((m,i)=>bell(T+.2+i*.1,mf(m+12),.12));[196,175,196].forEach((f,i)=>tone(T+1.0+i*.28,f,.24,'sawtooth',.07,{lp:900,to:f*.9,sl:1}));
-   timp(T+.9,98,.5);crash(T+1.1,.2,1.8);brass(T+1.5,mf(67),.8,.06);brass(T+1.5,mf(72),.8,.06);brass(T+1.5,mf(76),.8,.06);return 3.2},
+  curtain(){const T=ac.currentTime+.02,k=1.8; // stretched ~1.8x to follow the slower velvet curtain (swoosh swells as it starts to part, fanfare lands as it is wide open)
+   noise(T,.9*k,{type:'bandpass',f:400,f2:4200,q:1.2,v:.3,a:.3*k});jingle(T,16,.06*k,.7);[60,64,67,72,76,79,84].forEach((m,i)=>bell(T+(.2+i*.1)*k,mf(m+12),.12));[196,175,196].forEach((f,i)=>tone(T+(1.0+i*.28)*k,f,.3,'sawtooth',.07,{lp:900,to:f*.9,sl:1}));
+   timp(T+.9*k,98,.5);crash(T+1.1*k,.2,2.4);brass(T+1.5*k,mf(67),1.1,.06);brass(T+1.5*k,mf(72),1.1,.06);brass(T+1.5*k,mf(76),1.1,.06);jingle(T+1.55*k,10,.06,.5);return 3.2*k},
   rules(){const T=ac.currentTime+.02;[72,76,79].forEach((m,i)=>glock(T+i*.1,mf(m+12),.09));jingle(T+.35,4,.06,.3);return .8},
   roundStart(){const T=ac.currentTime+.02;timp(T,98,.7);[[67,0,.15],[72,.17,.15],[76,.34,.15],[79,.52,.8]].forEach(([m,t,d])=>{brass(T+t,mf(m),d,.07);if(t>.5)brass(T+t,mf(m-12),d,.06)});bell(T+.52,mf(91),.13);jingle(T+.5,10,.05,.6);return 1.6},
   roundGo(){const T=ac.currentTime+.02;noise(T,.55,{type:'bandpass',f:350,f2:4500,q:1.4,v:.32,a:.2});jingle(T+.25,12,.045,.7);bell(T+.5,mf(96),.15);bell(T+.55,mf(84),.12);timp(T+.5,110,.5);return 1.2},
@@ -73,6 +74,11 @@ const SFX=(()=>{
    PENT.forEach((m,i)=>glock(T+3.1+i*.07,mf(m),.1));bell(T+3.95,mf(96),.17);jingle(T+3.9,14,.04,.7);
    [196,175,196].forEach((f,i)=>{tone(T+4.2+i*.28,f,.25,'sawtooth',.07,{lp:900,to:f*.9,sl:1})});bell(T+5.1,mf(84),.12);bell(T+5.15,mf(91),.1);return 6},
   winnerPhone(){const T=ac.currentTime+.02;crash(T,.2,1.8);brass(T,mf(60),.9,.06);brass(T,mf(67),.9,.06);brass(T,mf(72),.9,.06);[72,76,79,84,88,91].forEach((m,i)=>bell(T+i*.07,mf(m+12),.12));jingle(T,12,.05,.6);return 2},
+  drop(){const T=ac.currentTime+.02,F=.83; // join drop: falling whistle (0.83 s, matches the CSS fall) then a soft landing thump + a smaller bounce
+   tone(T,2500,F,'sine',.07,{to:640,sl:1,a:.06,hold:F*.82,vib:[9,40]});tone(T,1250,F,'triangle',.025,{to:320,sl:1,a:.08,hold:F*.8});
+   tone(T+F,150,.3,'sine',.4,{to:46,sl:.5,a:.003});noise(T+F,.12,{type:'lowpass',f:650,v:.2,a:.002});glock(T+F+.03,mf(88),.05);
+   tone(T+1.34,130,.22,'sine',.2,{to:50,sl:.5,a:.003});noise(T+1.34,.08,{type:'lowpass',f:500,v:.08,a:.002});tone(T+1.5,110,.18,'sine',.08,{to:55,sl:.5,a:.003});return 0},
+  dramatic(){const T=ac.currentTime+.02;timp(T,65,.9);timp(T+.02,98,.4);noise(T,1.2,{type:'bandpass',f:500,f2:6000,q:1,v:.18,a:.5});crash(T+.04,.14,1.8);[72,76,79,84].forEach((m,i)=>bell(T+.1+i*.06,mf(m+12),.1));return 1.8},
   join(){const T=ac.currentTime+.02;bell(T,mf(88),.07);glock(T+.07,mf(95),.06);return 0},
   pause(){const T=ac.currentTime+.02;glock(T,mf(84),.1);glock(T+.12,mf(77),.1);glock(T+.24,mf(72),.1);return .5},
   resume(){const T=ac.currentTime+.02;glock(T,mf(72),.1);glock(T+.1,mf(79),.1);glock(T+.2,mf(84),.12);jingle(T+.2,4,.04,.4);return .6}};

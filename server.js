@@ -4,6 +4,11 @@ const {WebSocketServer}=require('ws');const AVA=require('./public/avatar.js');co
 const PORT=+(process.env.PORT||3100),MAXP=24,LEAVE_MS=+(process.env.LEAVE_MS||45000);
 const QBANKS={real:JSON.parse(fs.readFileSync(path.join(__dirname,'questions.json'),'utf8')),silly:JSON.parse(fs.readFileSync(path.join(__dirname,'questions-silly.json'),'utf8'))};
 const QBANK=QBANKS.real;
+// narrator clip lengths (public/narr/manifest.json, made by tools/gen-narrator.py): the server waits for the round-intro cutscene so no line is cut off
+let NARR={};try{NARR=JSON.parse(fs.readFileSync(path.join(__dirname,'public/narr/manifest.json'),'utf8'))}catch{}
+const nd=k=>(NARR[k]&&NARR[k].dur)||2.5;
+function introPlan(round,naughty){const keys=['round'+(round+1)];if(naughty)keys.push('naughtyHalf');const lead=round===3?2.0:1.2;const gap=.35;
+ return{keys,lead,text:keys.map(k=>(NARR[k]&&NARR[k].text)||''),ms:Math.round((Math.max(0,lead+keys.reduce((a,k)=>a+nd(k),0)+gap*(keys.length-1)+.8))*1000)}}
 // QSET=silly (env) makes the silly TEST pack the default; /host?qset=silly or /host?qset=real overrides it per game. Real questions are the default.
 const DEFAULT_QSET=process.env.QSET==='silly'?'silly':'real';
 const LADDERS=[[10,50,100,150,200,250,300,350,400,450],[100,200,300,400,500,600,700,800,900,1000],[1000,1500,2000,2500,3000,3500,4000,4500,5000,5500],[5000,10000,15000,20000,25000,30000,35000,40000,45000,50000]];
@@ -27,13 +32,15 @@ const clipName=(s,max=NAME_MAX)=>{s=String(s||'').replace(/[\u0000-\u001f\u007f<
 
 class Game{
  constructor(host,qset){this.qset=QBANKS[qset]?qset:DEFAULT_QSET;this.code=newCode();this.hostKey=crypto.randomUUID();this.host=host;this.players=new Map();this.banned=new Set();this.phase='lobby';
-  this.cfg={roundSecs:[180,160,140,180],bankSecs:6,qSecs:6,revealMs:3200,voteSecs:40,voteStepMs:2300,timeupMs:3500};
+  this.cfg={roundSecs:[180,160,140,180],bankSecs:6,qSecs:8,introMs:0,revealMs:3200,voteSecs:40,voteStepMs:2300,timeupMs:3500};
   this.round=-1;this.used=new Set();this.naughty=null;this.lastNaughty=null;this.history=[];this.paused=false;this.log=[];
   this.joinUrl=`${publicUrl()}/join?code=${this.code}`}
  active(){return [...this.players.values()].filter(p=>!p.left)}
  // ---------- flow ----------
  start(){if(this.phase!=='lobby'||!this.active().length)return;this.phase='rules';this.broadcast()}
- roundIntro(){this.round++;this.phase='roundIntro';this.naughty=this.nextNaughty??null;this.nextNaughty=null;this.broadcast()}
+ roundIntro(){this.round++;this.phase='roundIntro';this.naughty=this.nextNaughty??null;this.nextNaughty=null;
+  // cutscene: the TV narrator explains the round; the server starts the round by itself when the lines are done (cfg.introMs overrides, for tests)
+  this.intro=introPlan(this.round,!!this.naughty);this.stageEnds=Date.now()+(this.cfg.introMs||Math.max(6500,this.intro.ms));this.introSecs=(this.stageEnds-Date.now())/1000;this.broadcast()}
  startRound(){const ps=this.active();if(!ps.length)return;this.phase='play';this.rung=0;this.bankLost=0;
   // rotate: round r starts r players later than round 0's order
   if(!this.order)this.order=shuffle(ps.map(p=>p.id));for(const p of ps)if(!this.order.includes(p.id))this.order.push(p.id);
@@ -77,7 +84,7 @@ class Game{
   this.nextNaughty=pick.id;this.history.push({round:this.round,naughty:pick.id,tally:{...tally},reason,rp:Object.fromEntries(ps.map(p=>[p.id,p.roundPts]))});
   this.phase='voteReveal';this.revealIdx=0;this.stageEnds=Date.now()+this.cfg.voteStepMs;this.broadcast()}
  stepReveal(){if(this.revealIdx<this.reveal.order.length){this.revealIdx++;this.stageEnds=Date.now()+(this.revealIdx>=this.reveal.order.length?this.cfg.voteStepMs*1.3:this.cfg.voteStepMs)}else{this.phase='naughty';this.stageEnds=null}this.broadcast()}
- finalReveal(){this.phase='final';this.standings=this.active().sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name)).map((p,i,a)=>({id:p.id,name:p.name,avatar:p.avatar,score:p.score,place:a.findIndex(x=>x.score===p.score)+1}));this.finalIdx=0;this.stageEnds=Date.now()+(this.standings.length===1?6500:2500)}
+ finalReveal(){this.phase='final';this.standings=this.active().sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name)).map((p,i,a)=>({id:p.id,name:p.name,avatar:p.avatar,score:p.score,place:a.findIndex(x=>x.score===p.score)+1}));this.finalIdx=0;this.stageEnds=Date.now()+(this.standings.length===1?6500:3200)}
  stepFinal(){const n=this.standings.length;if(this.finalIdx<n){this.finalIdx++;const left=n-this.finalIdx;this.stageEnds=this.finalIdx>=n?null:Date.now()+(left<2?7000:left<3?4200:left<4?3200:1600)}this.broadcast()}
  hostNext(){if(this.phase==='lobby')this.start();else if(this.phase==='rules')this.roundIntro();else if(this.phase==='roundIntro')this.startRound();else if(this.phase==='naughty')this.roundIntro();else if(this.phase==='voteReveal'){this.revealIdx=this.reveal.order.length;this.phase='naughty';this.stageEnds=null;this.broadcast()}else if(this.phase==='vote')this.closeVote();else if(this.phase==='timeup')this.afterTimeup();else if(this.phase==='final'&&this.finalIdx<this.standings.length){this.finalIdx=this.standings.length;this.stageEnds=null;this.broadcast()}}
  endRoundEarly(){if(this.phase!=='play')return;this.forceEnd=true;this.clockOut=true;this.roundEndsAt=Date.now();if(this.stage!=='reveal'){this.forceEnd=false;this.endRound()}}
@@ -86,6 +93,7 @@ class Game{
   if(this.phase==='play'){if(now>=this.roundEndsAt&&!this.clockOut){this.clockOut=true;this.broadcast()}
    if(this.stage==='bank'&&!this.eligible(this.cur))this.stageEnds=0;
    if(this.stageEnds&&now>=this.stageEnds){if(this.stage==='bank')this.askQuestion(),this.broadcast();else if(this.stage==='question')this.answerQ(null);else if(this.stage==='reveal')this.nextTurn()}}
+  else if(this.phase==='roundIntro'&&this.stageEnds&&now>=this.stageEnds){this.stageEnds=null;this.startRound()}
   else if(this.phase==='timeup'&&now>=this.stageEnds)this.afterTimeup();
   else if(this.phase==='vote'&&now>=this.stageEnds)this.closeVote();
   else if(this.phase==='voteReveal'&&now>=this.stageEnds)this.stepReveal();
@@ -94,7 +102,7 @@ class Game{
  mini(p){return p&&{id:p.id,name:p.name,avatar:p.avatar,connected:isOn(p)}}
  upNext(){if(this.phase!=='play')return[];const n=this.order.length,out=[];for(let k=0;k<n&&out.length<Math.min(n,8);k++){const id=this.order[(this.ti+k)%n];if(this.eligible(id)&&!(this.clockOut&&k>0&&this.played.has(id)))out.push({...this.mini(this.players.get(id)),k:out.length})}return out}
  turnsUntil(id){if(this.phase!=='play')return null;const n=this.order.length;let c=0;for(let k=0;k<n;k++){const x=this.order[(this.ti+k)%n];if(x===id)return c;if(this.eligible(x))c++}return null}
- common(){return{qset:this.qset,phase:this.phase,paused:this.paused,now:Date.now(),round:this.round,roundName:ROUND_NAMES[this.round],ladder:LADDERS[this.round]||null,ladders:LADDERS,naughty:this.mini(this.players.get(this.naughty))}}
+ common(){return{qset:this.qset,qSecs:this.cfg.qSecs,phase:this.phase,paused:this.paused,now:Date.now(),round:this.round,roundName:ROUND_NAMES[this.round],ladder:LADDERS[this.round]||null,ladders:LADDERS,naughty:this.mini(this.players.get(this.naughty))}}
  playView(forId){const p=this.players.get(this.cur),q=this.q,showQ=this.stage!=='bank';
   return{stage:this.stage,cur:this.mini(p),rung:this.rung,rungVal:this.rungVal(),bank:this.bank(),roundEndsAt:this.roundEndsAt,roundSecs:this.cfg.roundSecs[this.round],clockOut:this.clockOut,stageEnds:this.stageEnds,stageSecs:this.stage==='bank'?this.cfg.bankSecs:this.stage==='question'?this.cfg.qSecs:this.cfg.revealMs/1000,
    q:showQ&&q?{q:q.q,opts:q.opts,diff:q.diff,cat:q.cat,no:this.qNo,correct:this.stage==='reveal'?q.correct:undefined}:null,banked:this.banked,answer:this.stage==='reveal'?this.answer:undefined,result:this.stage==='reveal'?this.result:null,upNext:this.upNext(),
@@ -102,7 +110,7 @@ class Game{
  hostView(){const c=this.common(),ps=this.active();const roster=ps.map(p=>({...this.mini(p)}));
   if(this.phase==='lobby')return{...c,code:this.code,joinUrl:this.joinUrl,players:roster,cfg:this.cfg};
   if(this.phase==='play')return{...c,roster,...this.playView()};
-  if(this.phase==='roundIntro')return{...c,roster,roundSecs:this.cfg.roundSecs[this.round],players:roster.length};
+  if(this.phase==='roundIntro')return{...c,roster,roundSecs:this.cfg.roundSecs[this.round],players:roster.length,stageEnds:this.stageEnds,stageSecs:this.introSecs,introKeys:this.intro.keys,introLead:this.intro.lead,introText:this.intro.text};
   if(this.phase==='timeup')return{...c,roster,lost:this.lostAtEnd};
   if(this.phase==='vote')return{...c,roster,stageEnds:this.stageEnds,voted:Object.keys(this.votes),voters:roster.filter(p=>p.connected)};
   if(this.phase==='voteReveal'||this.phase==='naughty'){const R=this.reveal,shown=R.order.slice(0,this.revealIdx);const tally={};for(const x of shown)tally[x.to]=(tally[x.to]||0)+1;
@@ -139,7 +147,7 @@ async function handle(ws,m){if(!m||typeof m.t!=='string')return;
   else if(m.t==='host:skip')g.skipQ();
   else if(m.t==='host:endRound')g.endRoundEarly();
   else if(m.t==='host:settings'&&g.phase==='lobby'){const s=m.cfg||{};if(Array.isArray(s.roundSecs)&&s.roundSecs.length===4)g.cfg.roundSecs=s.roundSecs.map(x=>Math.max(5,Math.min(900,+x||60)));
-   for(const k of ['bankSecs','qSecs','revealMs','voteSecs','voteStepMs','timeupMs'])if(s[k]!=null&&+s[k]>0)g.cfg[k]=+s[k];g.broadcast()}
+   for(const k of ['bankSecs','qSecs','introMs','revealMs','voteSecs','voteStepMs','timeupMs'])if(s[k]!=null&&+s[k]>0)g.cfg[k]=+s[k];g.broadcast()}
   else if(m.t==='host:kick'){const p=g.players.get(m.pid);if(p&&!p.left){send(p.ws,{t:'kicked'});g.leave(p)}}
   else if(m.t==='host:ban'){const p=g.players.get(m.pid);if(p){g.banned.add(p.id);send(p.ws,{t:'banned'});const w=p.ws;p.ws=null;g.leave(p);g.players.delete(p.id);if(g.order)g.order=g.order.filter(x=>x!==p.id);setTimeout(()=>{try{w&&w.close()}catch{}},300);g.broadcast()}}
   else if(m.t==='host:debug'&&process.env.WE_DEBUG)send(ws,{t:'debug',correct:g.q?.correct,cur:g.cur,scores:[...g.players.values()].map(p=>({id:p.id,name:p.name,score:p.score,roundPts:p.roundPts})),used:g.used.size,log:g.log,history:g.history,naughty:g.naughty,rung:g.rung,order:g.order});

@@ -5,7 +5,7 @@ function whoosh(kind='up',dur=.5){if(MUTED)return;const c=audio();if(!c)return;c
  const up=kind!=='down';bp.frequency.setValueAtTime(up?350:2400,t);bp.frequency.exponentialRampToValueAtTime(up?2600:300,t+dur*.7);bp.frequency.exponentialRampToValueAtTime(up?900:180,t+dur);
  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.5,t+dur*.25);g.gain.exponentialRampToValueAtTime(.0001,t+dur);src.connect(bp).connect(g).connect(c.destination);src.start(t);src.stop(t+dur);
  const o=c.createOscillator(),og=c.createGain();o.type='sine';o.frequency.setValueAtTime(up?440:880,t);o.frequency.exponentialRampToValueAtTime(up?1320:220,t+dur*.8);og.gain.setValueAtTime(.0001,t);og.gain.exponentialRampToValueAtTime(.08,t+dur*.2);og.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(og).connect(c.destination);o.start(t);o.stop(t+dur)}
-function toggleMute(){MUTED=!MUTED;localStorage.sbMute=MUTED?'1':'0';MUSIC.sync();document.querySelectorAll('.gmute').forEach(b=>b.textContent=MUTED?'🔇':'🎵');const b=document.getElementById('mute');if(b)b.textContent=MUTED?'🔇':'🔊';if(!MUTED)SFX.play('join')}
+function toggleMute(){MUTED=!MUTED;localStorage.sbMute=MUTED?'1':'0';MUSIC.sync();if(MUTED)NARR.stop();document.querySelectorAll('.gmute').forEach(b=>b.textContent=MUTED?'🔇':'🎵');const b=document.getElementById('mute');if(b)b.textContent=MUTED?'🔇':'🔊';if(!MUTED)SFX.play('join')}
 // ---- music starts on the host's first click (browser rule), loops all game; SFX duck it ----
 document.addEventListener('click',()=>{audio();MUSIC.start()},{capture:true});
 document.addEventListener('keydown',()=>MUSIC.start(),{capture:true});
@@ -15,6 +15,8 @@ SFX.onPlay=(k,d)=>{if(d>0)MUSIC.duck(d*900+200,d>=1.5)};
 {const h=document.createElement('div');h.id='sndhint';h.textContent='🔊 Click anywhere to turn on the music';document.body.appendChild(h);
  setInterval(()=>{const off=!MUTED&&!MUSIC.playing;h.style.display=off?'block':'none'},700)}
 // ---- candy-cane curtain opening (start of the game) ----
-function startParty(){MUSIC.start();const c=document.createElement('div');c.id='curtain';c.innerHTML='<div class="cur l"></div><div class="cur r"></div><div class=curt><div class=curb>🎀</div>'+LOGO+' '+esc(document.title||'')+'<div class=cursub>Let the Christmas games begin!</div></div>';document.body.appendChild(c);
- SFX.play('curtain');
- setTimeout(()=>c.classList.add('open'),1300);setTimeout(()=>go('host:next'),1500);setTimeout(()=>c.remove(),5200)}
+// Red velvet theatre curtain: closed at first, parts slowly (CURTAIN_OPEN_MS, ~1.8x the old speed) once the fanfare swells, then fades. The narrator welcomes everyone while it opens.
+const CURTAIN_WAIT=1600,CURTAIN_OPEN_MS=5800;
+function startParty(){MUSIC.start();const c=document.createElement('div');c.id='curtain';c.innerHTML='<div class=val></div><div class="cur l"></div><div class="cur r"></div><div class=curt><div class=curb>🎀</div>'+LOGO+' '+esc(document.title||'')+'<div class=cursub>Let the Christmas games begin!</div></div>';document.body.appendChild(c);
+ SFX.play('curtain');NARR.say('welcome',{delay:3800,group:'welcome'});
+ setTimeout(()=>c.classList.add('open'),CURTAIN_WAIT);setTimeout(()=>go('host:next'),1500);setTimeout(()=>c.classList.add('gone'),CURTAIN_WAIT+CURTAIN_OPEN_MS+300);setTimeout(()=>c.remove(),CURTAIN_WAIT+CURTAIN_OPEN_MS+1500)}
